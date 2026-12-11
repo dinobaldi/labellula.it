@@ -15,7 +15,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: 76px; }
 body { margin: 0; background: var(--sfondo); color: var(--testo);
   font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: var(--accento); }
 .larg { width: min(1140px, 100% - 40px); margin-inline: auto; }
 h1, h2, h3 { line-height: 1.12; letter-spacing: -.02em; margin: 0 0 .5em; }
@@ -150,7 +150,7 @@ section.alterna { background: var(--carta); border-block: 1px solid var(--bordo)
 .museo .intro { color: #c4d8c6; }
 .museo a { color: #9ff0a9; }
 .museo-testa { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; margin-bottom: 18px; }
-.museo-testa img { height: 74px; width: auto; background: #fff; border-radius: 14px; padding: 8px 12px; }
+.museo-testa img { box-sizing: content-box; height: 58px; width: auto; background: #fff; border-radius: 14px; padding: 8px 12px; }
 .numeri { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 38px 0; }
 .numeri div { padding: 20px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); }
 .numeri b { display: block; font-size: 2rem; letter-spacing: -.02em; color: #fff; }
