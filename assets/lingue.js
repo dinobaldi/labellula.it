@@ -6,7 +6,7 @@ const LINGUE = { it: "Italiano", en: "English", fr: "Français", de: "Deutsch", 
 const TESTI = {
 en: {
   "titolo-pagina": "Labellula · your photo archive, searchable at last",
-  "nav-perche": "Why", "nav-funzioni": "Features", "nav-musei": "For museums", "nav-scarica": "Download",
+  "nav-articoli": "Articles", "nav-perche": "Why", "nav-funzioni": "Features", "nav-musei": "For museums", "nav-scarica": "Download",
   "eroe-occhiello": "Free software · Made in Italy",
   "eroe-titolo": "Your photo archive, <span class=\"acc\">searchable at last.</span>",
   "eroe-intro": "Labellula looks at every photo with an AI that runs <b>on your own computer</b>, writes a readable record next to the image and lets you search the whole archive like a search engine. With museum standards.",
@@ -83,7 +83,7 @@ en: {
 },
 fr: {
   "titolo-pagina": "Labellula · vos archives photo, enfin retrouvables",
-  "nav-perche": "Pourquoi", "nav-funzioni": "Fonctions", "nav-musei": "Pour les musées", "nav-scarica": "Télécharger",
+  "nav-articoli": "Articles", "nav-perche": "Pourquoi", "nav-funzioni": "Fonctions", "nav-musei": "Pour les musées", "nav-scarica": "Télécharger",
   "eroe-occhiello": "Logiciel libre · Made in Italy",
   "eroe-titolo": "Vos archives photo, <span class=\"acc\">enfin retrouvables.</span>",
   "eroe-intro": "Labellula regarde chaque photo avec une intelligence artificielle qui tourne <b>sur votre ordinateur</b>, écrit une fiche lisible à côté de l'image et vous permet de chercher dans toutes vos archives comme dans un moteur de recherche. Avec les normes des musées.",
@@ -160,7 +160,7 @@ fr: {
 },
 de: {
   "titolo-pagina": "Labellula · Ihr Fotoarchiv, endlich auffindbar",
-  "nav-perche": "Warum", "nav-funzioni": "Funktionen", "nav-musei": "Für Museen", "nav-scarica": "Download",
+  "nav-articoli": "Artikel", "nav-perche": "Warum", "nav-funzioni": "Funktionen", "nav-musei": "Für Museen", "nav-scarica": "Download",
   "eroe-occhiello": "Freie Software · Made in Italy",
   "eroe-titolo": "Ihr Fotoarchiv, <span class=\"acc\">endlich auffindbar.</span>",
   "eroe-intro": "Labellula betrachtet jedes Foto mit einer künstlichen Intelligenz, die <b>auf Ihrem eigenen Computer</b> läuft, schreibt eine lesbare Karteikarte neben das Bild und lässt Sie das ganze Archiv wie mit einer Suchmaschine durchsuchen. Nach Museumsstandards.",
@@ -237,7 +237,7 @@ de: {
 },
 es: {
   "titolo-pagina": "Labellula · tu archivo fotográfico, por fin localizable",
-  "nav-perche": "Por qué", "nav-funzioni": "Qué hace", "nav-musei": "Para museos", "nav-scarica": "Descargar",
+  "nav-articoli": "Artículos", "nav-perche": "Por qué", "nav-funzioni": "Qué hace", "nav-musei": "Para museos", "nav-scarica": "Descargar",
   "eroe-occhiello": "Software libre · Made in Italy",
   "eroe-titolo": "Tu archivo fotográfico, <span class=\"acc\">por fin localizable.</span>",
   "eroe-intro": "Labellula mira cada foto con una inteligencia artificial que funciona <b>en tu propio ordenador</b>, escribe una ficha legible junto a la imagen y te deja buscar en todo el archivo como en un buscador. Con los estándares de los museos.",

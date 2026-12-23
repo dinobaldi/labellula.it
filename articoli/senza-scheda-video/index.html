@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senza scheda video · Labellula</title><meta name="description" content="Cosa capisce delle tue foto un computer normale">
+<meta property="og:title" content="Senza scheda video"><meta property="og:description" content="Cosa capisce delle tue foto un computer normale">
+<meta property="og:image" content="https://labellula.it/articoli/senza-scheda-video/img/archivio.jpg"><meta property="og:url" content="https://labellula.it/articoli/senza-scheda-video/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../../img/labellula-marchio.svg"><link rel="stylesheet" href="../../assets/stile.css">
+<link rel="stylesheet" href="../../articoli/articolo.css"></head><body>
+<header class="barra"><div class="larg"><a class="marchio" href="../../"><img src="../../img/labellula-marchio.svg" alt="">Labellula</a>
+<select id="lingua" class="lingua" aria-label="Lingua / Language"><option value="it">Italiano</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option></select></div></header>
+<main class="articolo" lang="it" data-l="it" data-title="Senza scheda video · Labellula">
+<div class="occhiello">articolo</div><h1>Senza scheda video</h1><p class="intro">Cosa capisce delle tue foto un computer normale</p><p class="firma">Testi e analisi by Dino Baldi · Labellula 0.4.4 · prove di dicembre 2026</p>
+<p>Quando si parla di intelligenza artificiale sulle foto, la prima domanda è sempre la stessa: che scheda video serve? Per farsi scrivere titolo e descrizione, serve davvero. Ma una buona parte di ciò che permette di ritrovare una foto non ha bisogno di una GPU: basta il processore.</p>
+<figure><img src="img/archivio.jpg" alt="L&#x27;archivio dimostrativo in Labellula: 17 foto, 17 schede" loading="lazy"><figcaption>L'archivio dimostrativo in Labellula: 17 foto, 17 schede</figcaption></figure>
+<h2>Cosa scrive il processore</h2>
+<p>Per ogni foto Labellula crea un file di testo, la scheda, nella cartella <code>_txt</code> accanto all'immagine. Senza scheda video compila queste voci:</p>
+<ul><li><strong>Luogo e periodo</strong>: dal GPS e dalla data dello scatto; se mancano, dal nome della cartella.</li><li><strong>Occasione</strong>: dal nome della cartella.</li><li><strong>Persone</strong>: quanti volti riconoscibili ci sono (un piccolo modello che si chiama YuNet).</li><li><strong>Soggetti</strong>: cane, fiori, auto, computer… (SigLIP, un modello che confronta l'immagine con delle frasi).</li><li><strong>Aspetti fotografici</strong>: orientamento, risoluzione, nitidezza, esposizione.</li></ul>
+<p>Ogni informazione dice da dove arriva: «da EXIF», «dalla cartella», «probabile». Non scrive titolo, descrizione, testi visibili né parole chiave: quelli li fa un modello più grande, sulla scheda video di casa oppure, se vuoi, con l'elaborazione remota a crediti.</p>
+<h2>Un esempio</h2>
+<figure><img src="img/scheda.jpg" alt="La scheda di un Commodore PET scritta dal solo processore" loading="lazy"><figcaption>La scheda di un Commodore PET scritta dal solo processore</figcaption></figure>
+<p>Di questo Commodore PET il computer non «sa» niente in partenza. La data viene dalla fotocamera. Pavia viene dal nome della cartella, «2022-05-12 ctrlalt.museum Pavia - inaugurazione», e la scheda lo dichiara. Il nome del computer lo aggiunge SigLIP, con un «probabile»: nella ricerca, scrivendo «Commodore PET», esce proprio questa foto.</p>
+<p>La morale è poco tecnologica: chiama bene le cartelle. È il regalo più grande che puoi fare al tuo archivio.</p>
+<h2>Quanto ci mette</h2>
+<p>Ho misurato su un portatile del 2019 (Intel i9-9880H, 8 core), senza usare la scheda video. Le foto sono le 17 dimostrative ripetute sei volte.</p>
+<div class="scorri"><table><tr><th>Foto</th><th>Quante</th><th>Velocità</th></tr><tr><td>originali, piccole</td><td>102</td><td>7,1 e 7,3 foto al secondo (due prove)</td></tr><tr><td>ingrandite a 4.000 pixel sul lato lungo</td><td>102</td><td>5,1 foto al secondo</td></tr></table></div>
+<p>A quel ritmo 10.000 foto richiederebbero circa mezz'ora. È una stima, non una prova: le foto sono poche e ripetute, quelle grandi sono ingrandite e non scattate così, e un disco esterno lento può cambiare molto.</p>
+<h2>Dove sbaglia</h2>
+<p>Sulle 17 foto ho guardato i soggetti uno per uno.</p>
+<ul><li><strong>Giusti</strong>: Commodore PET, Apple IIc e le due foto del Famicom, tutti segnati «probabile».</li><li><strong>Generici</strong>: il Commodore 64 è solo un «computer».</li><li><strong>Sbagliato</strong>: un IBM 5114 è diventato un «IBM PC 5150, probabile». Sono due macchine IBM diverse, e quel «probabile» va preso sul serio.</li><li><strong>Vuoti</strong>: per l'oscilloscopio e per la nebulosa non ha scritto nessun soggetto.</li></ul>
+<p>È un controllo a occhio su poche foto, quasi tutte di computer d'epoca: non è una percentuale di errore. E nelle foto dimostrative non ci sono volti, quindi il conteggio delle persone qui non è messo alla prova. La scheda si può sempre correggere a mano, e Labellula non riscrive quelle corrette.</p>
+<h2>Cosa serve</h2>
+<p>Labellula è software libero per Windows, macOS e Linux. Sui computer non adatti al modello grande il processore è la scelta automatica: non serve nessun codice e le foto restano sul computer. La prima volta scarica i modelli (circa 210 MB per i soggetti). Sui Mac Intel che hanno solo Python 3.14 funziona tutto tranne i soggetti.</p>
+<p><a href="../../#scarica">Scarica Labellula</a></p>
+<p><a href="../#it">← Articoli</a></p>
+</main>
+<main class="articolo" lang="en" data-l="en" data-title="No graphics card · Labellula">
+<div class="occhiello">article</div><h1>No graphics card</h1><p class="intro">What an ordinary computer understands about your photos</p><p class="firma">Text and analysis by Dino Baldi · Labellula 0.4.4 · tests from December 2026</p>
+<p>When people talk about artificial intelligence and photos, the first question is always the same: which graphics card do I need? To get a written title and description, you really do need one. But a good part of what helps you find a photo again needs no GPU: the processor is enough.</p>
+<figure><img src="img/archivio.jpg" alt="The demo archive in Labellula: 17 photos, 17 records" loading="lazy"><figcaption>The demo archive in Labellula: 17 photos, 17 records</figcaption></figure>
+<h2>What the processor writes</h2>
+<p>For every photo Labellula creates a text file, the record, in a <code>_txt</code> folder next to the image. Without a graphics card it fills in these fields:</p>
+<ul><li><strong>Place and period</strong>: from the GPS and the date the photo was taken; if they are missing, from the folder name.</li><li><strong>Occasion</strong>: from the folder name.</li><li><strong>People</strong>: how many recognisable faces there are (a small model called YuNet).</li><li><strong>Subjects</strong>: dog, flowers, car, computer… (SigLIP, a model that compares the image with a set of sentences).</li><li><strong>Photographic aspects</strong>: orientation, resolution, sharpness, exposure.</li></ul>
+<p>Every piece of information says where it comes from: “from EXIF”, “from the folder”, “probable”. It does not write a title, a description, visible text or keywords: those are written by a larger model, on a graphics card at home or, if you wish, through the pay-per-credit remote processing.</p>
+<h2>An example</h2>
+<figure><img src="img/scheda.jpg" alt="The record of a Commodore PET written by the processor alone" loading="lazy"><figcaption>The record of a Commodore PET written by the processor alone</figcaption></figure>
+<p>The computer starts out “knowing” nothing about this Commodore PET. The date comes from the camera. Pavia comes from the folder name, “2022-05-12 ctrlalt.museum Pavia - inaugurazione”, and the record says so. The name of the computer is added by SigLIP, marked “probable”: searching for “Commodore PET” brings up exactly this photo.</p>
+<p>The moral is not very technological: name your folders well. It is the biggest gift you can give your archive.</p>
+<h2>How long it takes</h2>
+<p>I measured on a 2019 laptop (Intel i9-9880H, 8 cores), without using the graphics card. The photos are the 17 demo ones repeated six times.</p>
+<div class="scorri"><table><tr><th>Photos</th><th>How many</th><th>Speed</th></tr><tr><td>original, small</td><td>102</td><td>7.1 and 7.3 photos per second (two runs)</td></tr><tr><td>enlarged to 4,000 pixels on the long side</td><td>102</td><td>5.1 photos per second</td></tr></table></div>
+<p>At that pace 10,000 photos would take about half an hour. It is an estimate, not a test: the photos are few and repeated, the large ones were enlarged rather than shot that way, and a slow external disk can change a lot.</p>
+<h2>Where it gets things wrong</h2>
+<p>I checked the subjects of the 17 photos one by one.</p>
+<ul><li><strong>Right</strong>: Commodore PET, Apple IIc and the two Famicom photos, all marked “probable”.</li><li><strong>Generic</strong>: the Commodore 64 is just a “computer”.</li><li><strong>Wrong</strong>: an IBM 5114 became an “IBM PC 5150, probable”. They are two different IBM machines, and that “probable” should be taken seriously.</li><li><strong>Empty</strong>: for the oscilloscope and the nebula it wrote no subject at all.</li></ul>
+<p>This is a check by eye on a few photos, almost all of vintage computers: it is not an error rate. And there are no faces in the demo photos, so people counting is not put to the test here. A record can always be corrected by hand, and Labellula does not rewrite corrected ones.</p>
+<h2>What you need</h2>
+<p>Labellula is free software for Windows, macOS and Linux. On computers that cannot run the large model, the processor is the automatic choice: no code is needed and the photos stay on your computer. The first time it downloads the models (about 210 MB for the subjects). On Intel Macs that only have Python 3.14 everything works except the subjects.</p>
+<p><a href="../../#scarica">Download Labellula</a></p>
+<p><a href="../#en">← Articles</a></p>
+</main>
+<main class="articolo" lang="fr" data-l="fr" data-title="Sans carte graphique · Labellula">
+<div class="occhiello">article</div><h1>Sans carte graphique</h1><p class="intro">Ce qu'un ordinateur ordinaire comprend de vos photos</p><p class="firma">Textes et analyse by Dino Baldi · Labellula 0.4.4 · essais de décembre 2026</p>
+<p>Quand on parle d'intelligence artificielle appliquée aux photos, la première question est toujours la même : quelle carte graphique faut-il ? Pour faire rédiger un titre et une description, il en faut vraiment une. Mais une bonne partie de ce qui permet de retrouver une photo se passe de GPU : le processeur suffit.</p>
+<figure><img src="img/archivio.jpg" alt="L&#x27;archive de démonstration dans Labellula : 17 photos, 17 fiches" loading="lazy"><figcaption>L'archive de démonstration dans Labellula : 17 photos, 17 fiches</figcaption></figure>
+<h2>Ce qu'écrit le processeur</h2>
+<p>Pour chaque photo, Labellula crée un fichier texte, la fiche, dans le dossier <code>_txt</code> à côté de l'image. Sans carte graphique, il remplit ces rubriques :</p>
+<ul><li><strong>Lieu et période</strong> : à partir du GPS et de la date de prise de vue ; à défaut, à partir du nom du dossier.</li><li><strong>Occasion</strong> : à partir du nom du dossier.</li><li><strong>Personnes</strong> : combien de visages reconnaissables il y a (un petit modèle appelé YuNet).</li><li><strong>Sujets</strong> : chien, fleurs, voiture, ordinateur… (SigLIP, un modèle qui compare l'image à des phrases).</li><li><strong>Aspects photographiques</strong> : orientation, résolution, netteté, exposition.</li></ul>
+<p>Chaque information indique sa provenance : « d'après EXIF », « d'après le dossier », « probable ». Il n'écrit ni titre, ni description, ni textes visibles, ni mots-clés : c'est le travail d'un modèle plus grand, sur une carte graphique à la maison ou, si vous le souhaitez, par le traitement à distance à crédits.</p>
+<h2>Un exemple</h2>
+<figure><img src="img/scheda.jpg" alt="La fiche d&#x27;un Commodore PET écrite par le seul processeur" loading="lazy"><figcaption>La fiche d'un Commodore PET écrite par le seul processeur</figcaption></figure>
+<p>De ce Commodore PET, l'ordinateur ne « sait » rien au départ. La date vient de l'appareil photo. Pavie vient du nom du dossier, « 2022-05-12 ctrlalt.museum Pavia - inaugurazione », et la fiche le précise. Le nom de l'ordinateur est ajouté par SigLIP, avec la mention « probable » : en cherchant « Commodore PET », c'est bien cette photo qui sort.</p>
+<p>La morale est peu technologique : nommez bien vos dossiers. C'est le plus beau cadeau à faire à votre archive.</p>
+<h2>Combien de temps il faut</h2>
+<p>J'ai mesuré sur un ordinateur portable de 2019 (Intel i9-9880H, 8 cœurs), sans utiliser la carte graphique. Les photos sont les 17 de démonstration répétées six fois.</p>
+<div class="scorri"><table><tr><th>Photos</th><th>Nombre</th><th>Vitesse</th></tr><tr><td>originales, petites</td><td>102</td><td>7,1 et 7,3 photos par seconde (deux essais)</td></tr><tr><td>agrandies à 4 000 pixels sur le grand côté</td><td>102</td><td>5,1 photos par seconde</td></tr></table></div>
+<p>À ce rythme, 10 000 photos demanderaient environ une demi-heure. C'est une estimation, pas un essai : les photos sont peu nombreuses et répétées, les grandes ont été agrandies et non prises ainsi, et un disque externe lent peut changer beaucoup de choses.</p>
+<h2>Où il se trompe</h2>
+<p>J'ai vérifié les sujets des 17 photos un par un.</p>
+<ul><li><strong>Justes</strong> : Commodore PET, Apple IIc et les deux photos du Famicom, tous marqués « probable ».</li><li><strong>Génériques</strong> : le Commodore 64 n'est qu'un « ordinateur ».</li><li><strong>Faux</strong> : un IBM 5114 est devenu un « IBM PC 5150, probable ». Ce sont deux machines IBM différentes, et ce « probable » est à prendre au sérieux.</li><li><strong>Vides</strong> : pour l'oscilloscope et la nébuleuse, aucun sujet.</li></ul>
+<p>C'est un contrôle à l'œil sur peu de photos, presque toutes d'ordinateurs anciens : ce n'est pas un taux d'erreur. Et les photos de démonstration ne contiennent aucun visage : le comptage des personnes n'est donc pas mis à l'épreuve ici. La fiche peut toujours être corrigée à la main, et Labellula ne réécrit pas les fiches corrigées.</p>
+<h2>Ce qu'il faut</h2>
+<p>Labellula est un logiciel libre pour Windows, macOS et Linux. Sur les ordinateurs qui ne peuvent pas faire tourner le grand modèle, le processeur est le choix automatique : aucun code n'est nécessaire et les photos restent sur l'ordinateur. La première fois, il télécharge les modèles (environ 210 Mo pour les sujets). Sur les Mac Intel qui n'ont que Python 3.14, tout fonctionne sauf les sujets.</p>
+<p><a href="../../#scarica">Télécharger Labellula</a></p>
+<p><a href="../#fr">← Articles</a></p>
+</main>
+<main class="articolo" lang="de" data-l="de" data-title="Ohne Grafikkarte · Labellula">
+<div class="occhiello">Artikel</div><h1>Ohne Grafikkarte</h1><p class="intro">Was ein normaler Computer von deinen Fotos versteht</p><p class="firma">Texte und Analyse by Dino Baldi · Labellula 0.4.4 · Tests vom Dezember 2026</p>
+<p>Wenn es um künstliche Intelligenz und Fotos geht, lautet die erste Frage immer gleich: Welche Grafikkarte braucht man? Um Titel und Beschreibung schreiben zu lassen, braucht man wirklich eine. Doch ein guter Teil dessen, was ein Foto wiederfindbar macht, kommt ohne GPU aus: Der Prozessor reicht.</p>
+<figure><img src="img/archivio.jpg" alt="Das Demo-Archiv in Labellula: 17 Fotos, 17 Karteikarten" loading="lazy"><figcaption>Das Demo-Archiv in Labellula: 17 Fotos, 17 Karteikarten</figcaption></figure>
+<h2>Was der Prozessor schreibt</h2>
+<p>Zu jedem Foto legt Labellula eine Textdatei an, die Karteikarte, im Ordner <code>_txt</code> neben dem Bild. Ohne Grafikkarte füllt es diese Felder aus:</p>
+<ul><li><strong>Ort und Zeit</strong>: aus GPS und Aufnahmedatum; fehlen sie, aus dem Ordnernamen.</li><li><strong>Anlass</strong>: aus dem Ordnernamen.</li><li><strong>Personen</strong>: wie viele erkennbare Gesichter zu sehen sind (ein kleines Modell namens YuNet).</li><li><strong>Motive</strong>: Hund, Blumen, Auto, Computer… (SigLIP, ein Modell, das das Bild mit Sätzen vergleicht).</li><li><strong>Fotografische Merkmale</strong>: Format, Auflösung, Schärfe, Belichtung.</li></ul>
+<p>Jede Angabe nennt ihre Herkunft: „aus EXIF“, „aus dem Ordner“, „wahrscheinlich“. Titel, Beschreibung, sichtbare Texte und Schlagwörter schreibt er nicht: Das übernimmt ein größeres Modell, auf einer Grafikkarte zu Hause oder, wenn du möchtest, über die Fernverarbeitung mit Guthaben.</p>
+<h2>Ein Beispiel</h2>
+<figure><img src="img/scheda.jpg" alt="Die Karteikarte eines Commodore PET, allein vom Prozessor geschrieben" loading="lazy"><figcaption>Die Karteikarte eines Commodore PET, allein vom Prozessor geschrieben</figcaption></figure>
+<p>Über diesen Commodore PET „weiß“ der Computer anfangs nichts. Das Datum kommt von der Kamera. Pavia kommt aus dem Ordnernamen „2022-05-12 ctrlalt.museum Pavia - inaugurazione“, und die Karte sagt das auch. Den Namen des Computers ergänzt SigLIP mit dem Zusatz „wahrscheinlich“: Die Suche nach „Commodore PET“ findet genau dieses Foto.</p>
+<p>Die Moral ist wenig technisch: Benenne deine Ordner gut. Es ist das größte Geschenk, das du deinem Archiv machen kannst.</p>
+<h2>Wie lange es dauert</h2>
+<p>Gemessen habe ich auf einem Laptop von 2019 (Intel i9-9880H, 8 Kerne), ohne die Grafikkarte zu nutzen. Die Fotos sind die 17 Demobilder, sechsmal wiederholt.</p>
+<div class="scorri"><table><tr><th>Fotos</th><th>Anzahl</th><th>Geschwindigkeit</th></tr><tr><td>Originale, klein</td><td>102</td><td>7,1 und 7,3 Fotos pro Sekunde (zwei Läufe)</td></tr><tr><td>auf 4.000 Pixel an der langen Seite vergrößert</td><td>102</td><td>5,1 Fotos pro Sekunde</td></tr></table></div>
+<p>In diesem Tempo bräuchten 10.000 Fotos etwa eine halbe Stunde. Das ist eine Schätzung, kein Test: Die Fotos sind wenige und wiederholt, die großen wurden vergrößert und nicht so aufgenommen, und eine langsame externe Festplatte kann viel ändern.</p>
+<h2>Wo er sich irrt</h2>
+<p>Ich habe die Motive der 17 Fotos einzeln angesehen.</p>
+<ul><li><strong>Richtig</strong>: Commodore PET, Apple IIc und die beiden Famicom-Fotos, alle mit „wahrscheinlich“.</li><li><strong>Allgemein</strong>: Der Commodore 64 ist nur ein „Computer“.</li><li><strong>Falsch</strong>: Aus einem IBM 5114 wurde ein „IBM PC 5150, wahrscheinlich“. Das sind zwei verschiedene IBM-Rechner, und dieses „wahrscheinlich“ sollte man ernst nehmen.</li><li><strong>Leer</strong>: Beim Oszilloskop und beim Nebel steht gar kein Motiv.</li></ul>
+<p>Das ist eine Kontrolle mit bloßem Auge an wenigen Fotos, fast alle von historischen Computern: keine Fehlerquote. Und auf den Demofotos gibt es keine Gesichter, das Zählen der Personen wird hier also nicht geprüft. Eine Karte lässt sich immer von Hand korrigieren, und korrigierte Karten überschreibt Labellula nicht.</p>
+<h2>Was man braucht</h2>
+<p>Labellula ist freie Software für Windows, macOS und Linux. Auf Computern, die das große Modell nicht schaffen, ist der Prozessor die automatische Wahl: Es braucht keinen Code, und die Fotos bleiben auf dem Computer. Beim ersten Mal werden die Modelle geladen (etwa 210 MB für die Motive). Auf Intel-Macs, die nur Python 3.14 haben, funktioniert alles außer den Motiven.</p>
+<p><a href="../../#scarica">Labellula herunterladen</a></p>
+<p><a href="../#de">← Artikel</a></p>
+</main>
+<main class="articolo" lang="es" data-l="es" data-title="Sin tarjeta gráfica · Labellula">
+<div class="occhiello">artículo</div><h1>Sin tarjeta gráfica</h1><p class="intro">Qué entiende de tus fotos un ordenador normal</p><p class="firma">Textos y análisis by Dino Baldi · Labellula 0.4.4 · pruebas de diciembre de 2026</p>
+<p>Cuando se habla de inteligencia artificial aplicada a las fotos, la primera pregunta es siempre la misma: ¿qué tarjeta gráfica hace falta? Para que escriba título y descripción, hace falta de verdad. Pero buena parte de lo que permite volver a encontrar una foto no necesita GPU: basta el procesador.</p>
+<figure><img src="img/archivio.jpg" alt="El archivo de demostración en Labellula: 17 fotos, 17 fichas" loading="lazy"><figcaption>El archivo de demostración en Labellula: 17 fotos, 17 fichas</figcaption></figure>
+<h2>Qué escribe el procesador</h2>
+<p>Para cada foto, Labellula crea un archivo de texto, la ficha, en la carpeta <code>_txt</code> junto a la imagen. Sin tarjeta gráfica rellena estos apartados:</p>
+<ul><li><strong>Lugar y período</strong>: a partir del GPS y de la fecha de la toma; si faltan, del nombre de la carpeta.</li><li><strong>Ocasión</strong>: del nombre de la carpeta.</li><li><strong>Personas</strong>: cuántas caras reconocibles hay (un pequeño modelo llamado YuNet).</li><li><strong>Sujetos</strong>: perro, flores, coche, ordenador… (SigLIP, un modelo que compara la imagen con frases).</li><li><strong>Aspectos fotográficos</strong>: orientación, resolución, nitidez, exposición.</li></ul>
+<p>Cada dato dice de dónde viene: «de EXIF», «de la carpeta», «probable». No escribe título, descripción, textos visibles ni palabras clave: eso lo hace un modelo más grande, en una tarjeta gráfica de casa o, si quieres, con el procesamiento remoto por créditos.</p>
+<h2>Un ejemplo</h2>
+<figure><img src="img/scheda.jpg" alt="La ficha de un Commodore PET escrita solo por el procesador" loading="lazy"><figcaption>La ficha de un Commodore PET escrita solo por el procesador</figcaption></figure>
+<p>De este Commodore PET el ordenador no «sabe» nada de partida. La fecha viene de la cámara. Pavía viene del nombre de la carpeta, «2022-05-12 ctrlalt.museum Pavia - inaugurazione», y la ficha lo declara. El nombre del ordenador lo añade SigLIP, con un «probable»: al buscar «Commodore PET», aparece precisamente esta foto.</p>
+<p>La moraleja es poco tecnológica: pon buenos nombres a las carpetas. Es el mejor regalo que puedes hacerle a tu archivo.</p>
+<h2>Cuánto tarda</h2>
+<p>Lo medí en un portátil de 2019 (Intel i9-9880H, 8 núcleos), sin usar la tarjeta gráfica. Las fotos son las 17 de demostración repetidas seis veces.</p>
+<div class="scorri"><table><tr><th>Fotos</th><th>Cuántas</th><th>Velocidad</th></tr><tr><td>originales, pequeñas</td><td>102</td><td>7,1 y 7,3 fotos por segundo (dos pruebas)</td></tr><tr><td>ampliadas a 4.000 píxeles en el lado largo</td><td>102</td><td>5,1 fotos por segundo</td></tr></table></div>
+<p>A ese ritmo, 10.000 fotos necesitarían alrededor de media hora. Es una estimación, no una prueba: las fotos son pocas y repetidas, las grandes están ampliadas y no tomadas así, y un disco externo lento puede cambiar mucho.</p>
+<h2>Dónde se equivoca</h2>
+<p>Miré los sujetos de las 17 fotos uno por uno.</p>
+<ul><li><strong>Correctos</strong>: Commodore PET, Apple IIc y las dos fotos del Famicom, todos marcados como «probable».</li><li><strong>Genéricos</strong>: el Commodore 64 es solo un «ordenador».</li><li><strong>Equivocado</strong>: un IBM 5114 se convirtió en un «IBM PC 5150, probable». Son dos máquinas de IBM distintas, y ese «probable» hay que tomárselo en serio.</li><li><strong>Vacíos</strong>: para el osciloscopio y la nebulosa no escribió ningún sujeto.</li></ul>
+<p>Es un control a ojo sobre pocas fotos, casi todas de ordenadores antiguos: no es un porcentaje de error. Y en las fotos de demostración no hay caras, así que el recuento de personas no se pone a prueba aquí. La ficha siempre se puede corregir a mano, y Labellula no reescribe las corregidas.</p>
+<h2>Qué hace falta</h2>
+<p>Labellula es software libre para Windows, macOS y Linux. En los ordenadores que no pueden con el modelo grande, el procesador es la opción automática: no hace falta ningún código y las fotos se quedan en el ordenador. La primera vez descarga los modelos (unos 210 MB para los sujetos). En los Mac Intel que solo tienen Python 3.14 funciona todo menos los sujetos.</p>
+<p><a href="../../#scarica">Descargar Labellula</a></p>
+<p><a href="../#es">← Artículos</a></p>
+</main>
+<script>
+const LS=["it", "en", "fr", "de", "es"],sel=document.getElementById('lingua');
+function lingua(l){if(!LS.includes(l))l=LS.includes('en')?'en':LS[0];sel.value=l;document.documentElement.lang=l;
+ document.querySelectorAll('main[data-l]').forEach(m=>{m.hidden=m.dataset.l!==l;if(!m.hidden)document.title=m.dataset.title})}
+function daHash(){let l=location.hash.slice(1,3);if(!LS.includes(l)){try{l=localStorage.getItem('labellula.lingua')}catch(e){}l=l||(navigator.language||'it').slice(0,2)}lingua(l)}
+sel.onchange=()=>{try{localStorage.setItem('labellula.lingua',sel.value)}catch(e){}history.replaceState(null,'','#'+sel.value);lingua(sel.value)};
+addEventListener('hashchange',daHash);daHash();
+</script></body></html>

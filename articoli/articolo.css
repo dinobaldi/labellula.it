@@ -1,0 +1,21 @@
+/* pagine degli articoli: si appoggia a assets/stile.css */
+.articolo { width: min(780px, 100% - 40px); margin: 40px auto 72px; }
+.articolo h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); }
+.articolo h2 { font-size: 1.6rem; margin-top: 44px; }
+.articolo .firma, .articolo figcaption { color: var(--tenue); font-size: .88rem; }
+.articolo figure { margin: 28px 0; }
+.articolo figure img { width: 100%; border-radius: 14px; border: 1px solid var(--bordo); box-shadow: var(--ombra); }
+.articolo figcaption { text-align: center; margin-top: 8px; }
+.articolo li { margin: 6px 0; }
+.articolo code { font-family: var(--mono); font-size: .92em; }
+.scorri { overflow-x: auto; }
+.articolo table { border-collapse: collapse; margin: 0 0 1em; font-size: .95rem; }
+.articolo th, .articolo td { text-align: left; padding: 7px 14px 7px 0; border-bottom: 1px solid var(--bordo); vertical-align: top; }
+.barra .lingua { margin-left: auto; }
+.articolo[hidden] { display: none; }
+.elenco { display: grid; gap: 20px; margin-top: 28px; }
+.voce { display: block; overflow: hidden; border: 1px solid var(--bordo); border-radius: var(--raggio); background: var(--carta); color: var(--testo); text-decoration: none; }
+.voce img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; }
+.voce div { padding: 18px 22px 20px; }
+.voce p { color: var(--tenue); margin-bottom: 8px; }
+.voce span { color: var(--accento); font-weight: 600; font-size: .92rem; }
