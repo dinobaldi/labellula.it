@@ -10,7 +10,7 @@ A computer can tell that there are three faces in a photo. It does not know they
 
 ## People first
 
-Labellula asks simple questions, one at a time: you, your partner, children, parents, siblings, grandparents, others. A name and a year of birth are enough. Out comes the tree, with kinship worked out in relation to you. The family above is invented.
+Labellula asks simple questions, one at a time: you, your partner, children, parents, siblings, grandparents, others. A name and a year of birth are enough. Out comes the tree, with kinship worked out in relation to you. The family is made up and the faces are computer-generated with [thispersondoesnotexist.com](https://thispersondoesnotexist.com/): none of these people exist.
 
 ## Then the faces
 
@@ -21,11 +21,16 @@ Labellula asks simple questions, one at a time: you, your partner, children, par
 
 A line in a record looks like this: “Recognised people: Dario (son, 9 years old)”. From then on you can search by name or by kinship.
 
+![The «Chi è?» (Who is it?) screen, in Italian: eight faces from one group and the names to choose from](chi.jpg)
+
+In this test: 51 photos, 54 faces found, 7 groups. Seven answers and every face had a name, with no mistakes. It is an easy test: each person's photos come from a single generated image, with small changes in tilt and light. It shows how it works, not how accurate it is on real photos.
+
 ## What you should know
 
 - Names only go into records that already exist: photos must be described first, and the processor is enough.
 - Recognition can be wrong: that is why there is a checking step.
 - With tens of thousands of photos the first face search takes hours. You can stop it and resume.
+- «Who is it?» only offers a group once it has at least six faces of the same person in two or more folders.
 
 ## Faces are a serious matter
 

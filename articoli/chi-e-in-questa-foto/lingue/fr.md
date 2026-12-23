@@ -10,7 +10,7 @@ L'ordinateur sait dire qu'il y a trois visages sur une photo. Il ignore que ce s
 
 ## D'abord les personnes
 
-Labellula pose des questions simples, une à la fois : vous, votre conjoint, les enfants, les parents, les frères et sœurs, les grands-parents, les autres. Un nom et une année de naissance suffisent. Il en sort l'arbre, avec la parenté calculée par rapport à vous. La famille ci-dessus est inventée.
+Labellula pose des questions simples, une à la fois : vous, votre conjoint, les enfants, les parents, les frères et sœurs, les grands-parents, les autres. Un nom et une année de naissance suffisent. Il en sort l'arbre, avec la parenté calculée par rapport à vous. La famille est inventée et les visages sont générés par ordinateur avec [thispersondoesnotexist.com](https://thispersondoesnotexist.com/) : aucune de ces personnes n'existe.
 
 ## Puis les visages
 
@@ -21,11 +21,16 @@ Labellula pose des questions simples, une à la fois : vous, votre conjoint, les
 
 Une ligne de fiche a cette forme : « Personnes reconnues : Dario (fils, 9 ans) ». On peut alors chercher par nom ou par parenté.
 
+![L'écran « Chi è? » (Qui est-ce ?), en italien : huit visages d'un même groupe et les noms à choisir](chi.jpg)
+
+Dans cet essai : 51 photos, 54 visages trouvés, 7 groupes. Sept réponses et chaque visage avait un nom, sans erreur. C'est un essai facile : les photos de chaque personne viennent d'une seule image générée, légèrement modifiée en inclinaison et en lumière. Il montre le fonctionnement, pas la précision sur de vraies photos.
+
 ## Ce qu'il faut savoir
 
 - Les noms ne vont que dans les fiches existantes : les photos doivent d'abord être décrites, et le processeur suffit.
 - La reconnaissance peut se tromper : c'est pourquoi il y a une étape de vérification.
 - Avec des dizaines de milliers de photos, la première recherche des visages prend des heures. On peut l'arrêter et la reprendre.
+- « Qui est-ce ? » ne propose un groupe que lorsqu'il réunit au moins six visages de la même personne dans deux dossiers ou plus.
 
 ## Les visages, c'est sérieux
 

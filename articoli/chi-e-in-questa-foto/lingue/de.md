@@ -10,7 +10,7 @@ Der Computer kann sagen, dass auf einem Foto drei Gesichter sind. Er weiß nicht
 
 ## Zuerst die Personen
 
-Labellula stellt einfache Fragen, eine nach der anderen: du, dein Partner, Kinder, Eltern, Geschwister, Großeltern, andere. Name und Geburtsjahr genügen. Daraus entsteht der Baum, mit der Verwandtschaft von dir aus berechnet. Die Familie oben ist erfunden.
+Labellula stellt einfache Fragen, eine nach der anderen: du, dein Partner, Kinder, Eltern, Geschwister, Großeltern, andere. Name und Geburtsjahr genügen. Daraus entsteht der Baum, mit der Verwandtschaft von dir aus berechnet. Die Familie ist erfunden und die Gesichter wurden mit [thispersondoesnotexist.com](https://thispersondoesnotexist.com/) am Computer erzeugt: Keine dieser Personen existiert.
 
 ## Dann die Gesichter
 
@@ -21,11 +21,16 @@ Labellula stellt einfache Fragen, eine nach der anderen: du, dein Partner, Kinde
 
 Eine Zeile sieht so aus: „Erkannte Personen: Dario (Sohn, 9 Jahre)“. Danach kann man nach Namen oder Verwandtschaft suchen.
 
+![Die Ansicht «Chi è?» (Wer ist das?), auf Italienisch: acht Gesichter einer Gruppe und die Namen zur Auswahl](chi.jpg)
+
+Im Versuch: 51 Fotos, 54 gefundene Gesichter, 7 Gruppen. Sieben Antworten, und jedes Gesicht hatte einen Namen, ohne Fehler. Es ist ein leichter Versuch: Die Fotos jeder Person stammen von einem einzigen erzeugten Bild, in Neigung und Licht leicht verändert. Er zeigt die Funktionsweise, nicht die Genauigkeit bei echten Fotos.
+
 ## Was man wissen sollte
 
 - Namen kommen nur in Karten, die es schon gibt: Die Fotos müssen erst beschrieben werden, und dafür reicht der Prozessor.
 - Die Erkennung kann sich irren: Deshalb gibt es den Prüfschritt.
 - Bei zehntausenden Fotos dauert die erste Gesichtersuche Stunden. Man kann sie anhalten und fortsetzen.
+- «Wer ist das?» schlägt eine Gruppe erst vor, wenn mindestens sechs Gesichter derselben Person aus zwei oder mehr Ordnern vorliegen.
 
 ## Gesichter sind eine ernste Sache
 
