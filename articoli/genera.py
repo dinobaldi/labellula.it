@@ -3,8 +3,8 @@ Entrano nell'indice solo gli articoli elencati in PUBBLICATI (le bozze non vanno
 import os, re, html, json, sys
 D = os.path.dirname(os.path.abspath(__file__)); LINGUE = ["it", "en", "fr", "de", "es"]; E = html.escape
 NOMI = dict(it="Italiano", en="English", fr="Français", de="Deutsch", es="Español")
-PUBBLICATI = ["nome-della-cartella", "viaggi-in-arrivo", "senza-scheda-video"]         # dal più recente
-COPERTINA = {"senza-scheda-video": "archivio.jpg", "viaggi-in-arrivo": "mappa.jpg", "nome-della-cartella": "c64.jpg"}
+PUBBLICATI = ["chi-e-in-questa-foto", "nome-della-cartella", "viaggi-in-arrivo", "senza-scheda-video"]         # dal più recente
+COPERTINA = {"senza-scheda-video": "archivio.jpg", "viaggi-in-arrivo": "mappa.jpg", "nome-della-cartella": "c64.jpg", "chi-e-in-questa-foto": "albero.jpg"}
 T = dict(it=("articolo", "Articoli", "Come funziona Labellula, raccontato con prove e limiti.", "leggi →"),
          en=("article", "Articles", "How Labellula works, told with tests and limits.", "read →"),
          fr=("article", "Articles", "Comment fonctionne Labellula, avec essais et limites.", "lire →"),
