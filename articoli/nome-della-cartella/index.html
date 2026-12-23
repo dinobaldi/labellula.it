@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il nome della cartella vale oro · Labellula</title><meta name="description" content="Come Labellula decide dove e quando è stata scattata una foto">
+<meta property="og:title" content="Il nome della cartella vale oro"><meta property="og:description" content="Come Labellula decide dove e quando è stata scattata una foto">
+<meta property="og:image" content="https://labellula.it/articoli/nome-della-cartella/img/c64.jpg"><meta property="og:url" content="https://labellula.it/articoli/nome-della-cartella/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../../img/labellula-marchio.svg"><link rel="stylesheet" href="../../assets/stile.css">
+<link rel="stylesheet" href="../../articoli/articolo.css"></head><body>
+<header class="barra"><div class="larg"><a class="marchio" href="../../"><img src="../../img/labellula-marchio.svg" alt="">Labellula</a>
+<select id="lingua" class="lingua" aria-label="Lingua / Language"><option value="it">Italiano</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option></select></div></header>
+<main class="articolo" lang="it" data-l="it" data-title="Il nome della cartella vale oro · Labellula">
+<div class="occhiello">articolo</div><h1>Il nome della cartella vale oro</h1><p class="intro">Come Labellula decide dove e quando è stata scattata una foto</p><p class="firma">Testi e analisi by Dino Baldi · Labellula 0.4.4 · prove di dicembre 2026</p>
+<p>«DCIM», «100APPLE», «Nuova cartella (3)». Oppure «2022-05-12 ctrlalt.museum Pavia - inaugurazione». La foto dentro è la stessa, ma nel secondo caso qualcuno ha già fatto metà della catalogazione. Ho provato a mettere la stessa immagine in cartelle diverse e a vedere che cosa cambia nella scheda.</p>
+<figure><img src="img/c64.jpg" alt="La foto della prova: un Commodore 64" loading="lazy"><figcaption>La foto della prova: un Commodore 64</figcaption></figure>
+<h2>Tre testimoni</h2>
+<p>Per il luogo e la data Labellula ascolta, nell'ordine di quanto si fida:</p>
+<ul><li><strong>Il GPS</strong> della foto, confrontato con un elenco di località che sta sul computer.</li><li><strong>La data della fotocamera</strong>, scritta nel file (EXIF).</li><li><strong>Il nome della cartella</strong>, e in mancanza d'altro quello del file.</li></ul>
+<p>La scheda dice sempre chi ha parlato: «dal GPS», «da EXIF», «dalla cartella».</p>
+<h2>La prova</h2>
+<p>La foto ha la data della fotocamera (12 maggio 2022) e nessun GPS. L'ho copiata in più cartelle e ho fatto lavorare il solo processore.</p>
+<div class="scorri"><table><tr><th>Cartella</th><th>Luogo</th><th>Occasione</th></tr><tr><td>DCIM/100APPLE</td><td>non determinabile</td><td>Commodore (dal nome del file)</td></tr><tr><td>Canon</td><td>non determinabile</td><td>Commodore (dal nome del file)</td></tr><tr><td>Casa</td><td>non determinabile</td><td>Casa</td></tr><tr><td>2022-05-12 ctrlalt.museum Pavia - inaugurazione</td><td>Pavia (dalla cartella)</td><td>ctrlalt.museum Pavia - inaugurazione</td></tr><tr><td>2024-02-04 Torino - fiera</td><td>Torino (dalla cartella)</td><td>Torino - fiera</td></tr></table></div>
+<p>La riga di «Canon» sembra banale e non lo è: Canon è anche un comune francese. Labellula conosce le marche più comuni e non le scambia per luoghi. L'aveva segnalato uno dei primi tester.</p>
+<h2>Quando i testimoni litigano</h2>
+<p>Nella cartella «2024-02-04 Torino - fiera» la data del nome non torna con quella della fotocamera. Labellula tiene la data EXIF e annota in fondo alla scheda che i due sono in contrasto: forse l'orologio era sbagliato, forse la foto è stata archiviata dopo.</p>
+<p>Poi ho aggiunto a una copia un GPS artificiale, a Pavia, e l'ho messa in «2022-05-12 gita a Torino». Ha vinto il GPS: luogo Pavia, occasione «gita a Torino». Il nome della cartella, in questo caso, racconta l'evento e non il posto.</p>
+<h2>Dove si può sbagliare</h2>
+<ul><li>Senza GPS il luogo della cartella viene creduto. Se in «Torino - fiera» finisce per errore una foto scattata a Pavia, la scheda dirà Torino. Nella riga in fondo il luogo è segnato «presunto».</li><li>La data della fotocamera vince sul nome: se l'orologio è sbagliato, è sbagliata la scheda.</li><li>Una cartella come «Casa» diventa un'occasione, ma non dice dove.</li><li>Sono poche prove fatte apposta, non una misura su un archivio vero.</li></ul>
+<h2>Cosa conviene fare</h2>
+<p>Un nome con <strong>data, luogo e occasione</strong> costa dieci secondi: «2026-08-14 Ginevra - vacanza». Non serve rifare l'archivio: basta cominciare dalle prossime.</p>
+<p><a href="../../#scarica">Scarica Labellula</a></p>
+<p><a href="../#it">← Articoli</a></p>
+</main>
+<main class="articolo" lang="en" data-l="en" data-title="The folder name is worth gold · Labellula">
+<div class="occhiello">article</div><h1>The folder name is worth gold</h1><p class="intro">How Labellula decides where and when a photo was taken</p><p class="firma">Text and analysis by Dino Baldi · Labellula 0.4.4 · tests from December 2026</p>
+<p>“DCIM”, “100APPLE”, “New folder (3)”. Or “2022-05-12 ctrlalt.museum Pavia - inaugurazione”. The photo inside is the same, but in the second case someone has already done half of the cataloguing. I tried putting the same image in different folders to see what changes in its record.</p>
+<figure><img src="img/c64.jpg" alt="The test photo: a Commodore 64" loading="lazy"><figcaption>The test photo: a Commodore 64</figcaption></figure>
+<h2>Three witnesses</h2>
+<p>For place and date Labellula listens to these, in order of how much it trusts them:</p>
+<ul><li><strong>The GPS</strong> of the photo, compared with a list of places stored on the computer.</li><li><strong>The camera date</strong>, written in the file (EXIF).</li><li><strong>The folder name</strong>, and failing anything else the file name.</li></ul>
+<p>The record always says who spoke: “from GPS”, “from EXIF”, “from the folder”.</p>
+<h2>The test</h2>
+<p>The photo has the camera date (12 May 2022) and no GPS. I copied it into several folders and let the processor alone do the work.</p>
+<div class="scorri"><table><tr><th>Folder</th><th>Place</th><th>Occasion</th></tr><tr><td>DCIM/100APPLE</td><td>cannot be determined</td><td>Commodore (from the file name)</td></tr><tr><td>Canon</td><td>cannot be determined</td><td>Commodore (from the file name)</td></tr><tr><td>Casa</td><td>cannot be determined</td><td>Casa</td></tr><tr><td>2022-05-12 ctrlalt.museum Pavia - inaugurazione</td><td>Pavia (from the folder)</td><td>ctrlalt.museum Pavia - inaugurazione</td></tr><tr><td>2024-02-04 Torino - fiera</td><td>Torino (from the folder)</td><td>Torino - fiera</td></tr></table></div>
+<p>The “Canon” row looks trivial and is not: Canon is also a French town. Labellula knows the most common brands and does not mistake them for places. One of the first testers reported it.</p>
+<h2>When the witnesses disagree</h2>
+<p>In the folder “2024-02-04 Torino - fiera” (“fiera” means fair) the date in the name does not match the camera's. Labellula keeps the EXIF date and notes at the bottom of the record that the two disagree: perhaps the clock was wrong, perhaps the photo was filed later.</p>
+<p>Then I added an artificial GPS position in Pavia to one copy and put it in “2022-05-12 gita a Torino” (a trip to Turin). The GPS won: place Pavia, occasion “gita a Torino”. In this case the folder name tells the event, not the spot.</p>
+<h2>Where it can go wrong</h2>
+<ul><li>Without GPS, the place in the folder name is believed. If a photo taken in Pavia ends up by mistake in “Torino - fiera”, the record will say Torino. In the bottom line the place is marked “presumed”.</li><li>The camera date beats the name: if the clock is wrong, the record is wrong.</li><li>A folder like “Casa” (home) becomes an occasion, but does not say where.</li><li>These are a few purpose-built tests, not a measurement on a real archive.</li></ul>
+<h2>What is worth doing</h2>
+<p>A name with <strong>date, place and occasion</strong> costs ten seconds: “2026-08-14 Geneva - holiday”. No need to redo the archive: just start with the next ones.</p>
+<p><a href="../../#scarica">Download Labellula</a></p>
+<p><a href="../#en">← Articles</a></p>
+</main>
+<main class="articolo" lang="fr" data-l="fr" data-title="Le nom du dossier vaut de l&#x27;or · Labellula">
+<div class="occhiello">article</div><h1>Le nom du dossier vaut de l'or</h1><p class="intro">Comment Labellula décide où et quand une photo a été prise</p><p class="firma">Textes et analyse by Dino Baldi · Labellula 0.4.4 · essais de décembre 2026</p>
+<p>« DCIM », « 100APPLE », « Nouveau dossier (3) ». Ou bien « 2022-05-12 ctrlalt.museum Pavia - inaugurazione ». La photo à l'intérieur est la même, mais dans le second cas quelqu'un a déjà fait la moitié du catalogage. J'ai placé la même image dans des dossiers différents pour voir ce qui change dans sa fiche.</p>
+<figure><img src="img/c64.jpg" alt="La photo de l&#x27;essai : un Commodore 64" loading="lazy"><figcaption>La photo de l'essai : un Commodore 64</figcaption></figure>
+<h2>Trois témoins</h2>
+<p>Pour le lieu et la date, Labellula écoute, dans l'ordre de la confiance qu'il leur accorde :</p>
+<ul><li><strong>Le GPS</strong> de la photo, comparé à une liste de localités présente sur l'ordinateur.</li><li><strong>La date de l'appareil</strong>, écrite dans le fichier (EXIF).</li><li><strong>Le nom du dossier</strong>, et à défaut le nom du fichier.</li></ul>
+<p>La fiche dit toujours qui a parlé : « d'après le GPS », « d'après EXIF », « d'après le dossier ».</p>
+<h2>L'essai</h2>
+<p>La photo porte la date de l'appareil (12 mai 2022) et aucun GPS. Je l'ai copiée dans plusieurs dossiers et j'ai laissé travailler le seul processeur.</p>
+<div class="scorri"><table><tr><th>Dossier</th><th>Lieu</th><th>Occasion</th></tr><tr><td>DCIM/100APPLE</td><td>impossible à déterminer</td><td>Commodore (d'après le nom du fichier)</td></tr><tr><td>Canon</td><td>impossible à déterminer</td><td>Commodore (d'après le nom du fichier)</td></tr><tr><td>Casa</td><td>impossible à déterminer</td><td>Casa</td></tr><tr><td>2022-05-12 ctrlalt.museum Pavia - inaugurazione</td><td>Pavie (d'après le dossier)</td><td>ctrlalt.museum Pavia - inaugurazione</td></tr><tr><td>2024-02-04 Torino - fiera</td><td>Turin (d'après le dossier)</td><td>Torino - fiera</td></tr></table></div>
+<p>La ligne « Canon » paraît banale et ne l'est pas : Canon est aussi une commune française. Labellula connaît les marques les plus courantes et ne les prend pas pour des lieux. C'est l'un des premiers testeurs qui l'avait signalé.</p>
+<h2>Quand les témoins se contredisent</h2>
+<p>Dans le dossier « 2024-02-04 Torino - fiera » (« fiera » veut dire foire), la date du nom ne correspond pas à celle de l'appareil. Labellula garde la date EXIF et note en bas de la fiche que les deux se contredisent : l'horloge était peut-être fausse, ou la photo a été classée plus tard.</p>
+<p>Ensuite, j'ai ajouté à une copie un GPS artificiel, à Pavie, et je l'ai mise dans « 2022-05-12 gita a Torino » (sortie à Turin). Le GPS l'a emporté : lieu Pavie, occasion « gita a Torino ». Ici, le nom du dossier raconte l'événement et non l'endroit.</p>
+<h2>Où l'on peut se tromper</h2>
+<ul><li>Sans GPS, le lieu du dossier est cru. Si une photo prise à Pavie atterrit par erreur dans « Torino - fiera », la fiche dira Turin. Dans la dernière ligne, le lieu est marqué « présumé ».</li><li>La date de l'appareil l'emporte sur le nom : si l'horloge est fausse, la fiche est fausse.</li><li>Un dossier comme « Casa » (maison) devient une occasion, mais ne dit pas où.</li><li>Ce sont quelques essais construits exprès, pas une mesure sur une vraie archive.</li></ul>
+<h2>Ce qu'il vaut mieux faire</h2>
+<p>Un nom avec <strong>date, lieu et occasion</strong> coûte dix secondes : « 2026-08-14 Genève - vacances ». Inutile de refaire l'archive : il suffit de commencer par les prochains.</p>
+<p><a href="../../#scarica">Télécharger Labellula</a></p>
+<p><a href="../#fr">← Articles</a></p>
+</main>
+<main class="articolo" lang="de" data-l="de" data-title="Der Ordnername ist Gold wert · Labellula">
+<div class="occhiello">Artikel</div><h1>Der Ordnername ist Gold wert</h1><p class="intro">Wie Labellula entscheidet, wo und wann ein Foto entstanden ist</p><p class="firma">Texte und Analyse by Dino Baldi · Labellula 0.4.4 · Tests vom Dezember 2026</p>
+<p>„DCIM“, „100APPLE“, „Neuer Ordner (3)“. Oder „2022-05-12 ctrlalt.museum Pavia - inaugurazione“. Das Foto darin ist dasselbe, doch im zweiten Fall hat jemand schon die halbe Katalogisierung erledigt. Ich habe dasselbe Bild in verschiedene Ordner gelegt und nachgesehen, was sich auf der Karteikarte ändert.</p>
+<figure><img src="img/c64.jpg" alt="Das Testfoto: ein Commodore 64" loading="lazy"><figcaption>Das Testfoto: ein Commodore 64</figcaption></figure>
+<h2>Drei Zeugen</h2>
+<p>Für Ort und Datum hört Labellula auf diese, in der Reihenfolge seines Vertrauens:</p>
+<ul><li><strong>Das GPS</strong> des Fotos, verglichen mit einem Ortsverzeichnis, das auf dem Computer liegt.</li><li><strong>Das Kameradatum</strong>, in der Datei gespeichert (EXIF).</li><li><strong>Den Ordnernamen</strong>, und wenn es sonst nichts gibt, den Dateinamen.</li></ul>
+<p>Die Karte sagt immer, wer gesprochen hat: „aus dem GPS“, „aus EXIF“, „aus dem Ordner“.</p>
+<h2>Der Test</h2>
+<p>Das Foto hat das Kameradatum (12. Mai 2022) und kein GPS. Ich habe es in mehrere Ordner kopiert und allein den Prozessor arbeiten lassen.</p>
+<div class="scorri"><table><tr><th>Ordner</th><th>Ort</th><th>Anlass</th></tr><tr><td>DCIM/100APPLE</td><td>nicht bestimmbar</td><td>Commodore (aus dem Dateinamen)</td></tr><tr><td>Canon</td><td>nicht bestimmbar</td><td>Commodore (aus dem Dateinamen)</td></tr><tr><td>Casa</td><td>nicht bestimmbar</td><td>Casa</td></tr><tr><td>2022-05-12 ctrlalt.museum Pavia - inaugurazione</td><td>Pavia (aus dem Ordner)</td><td>ctrlalt.museum Pavia - inaugurazione</td></tr><tr><td>2024-02-04 Torino - fiera</td><td>Turin (aus dem Ordner)</td><td>Torino - fiera</td></tr></table></div>
+<p>Die Zeile „Canon“ wirkt banal und ist es nicht: Canon ist auch eine französische Gemeinde. Labellula kennt die gängigsten Marken und hält sie nicht für Orte. Gemeldet hatte das einer der ersten Tester.</p>
+<h2>Wenn sich die Zeugen widersprechen</h2>
+<p>Im Ordner „2024-02-04 Torino - fiera“ („fiera“ heißt Messe) passt das Datum im Namen nicht zu dem der Kamera. Labellula behält das EXIF-Datum und vermerkt unten auf der Karte, dass sich beide widersprechen: Vielleicht ging die Uhr falsch, vielleicht wurde das Foto später einsortiert.</p>
+<p>Dann habe ich einer Kopie ein künstliches GPS in Pavia gegeben und sie in „2022-05-12 gita a Torino“ (Ausflug nach Turin) gelegt. Das GPS hat gewonnen: Ort Pavia, Anlass „gita a Torino“. Hier erzählt der Ordnername das Ereignis, nicht den Ort.</p>
+<h2>Wo man sich irren kann</h2>
+<ul><li>Ohne GPS wird dem Ort im Ordnernamen geglaubt. Landet ein in Pavia aufgenommenes Foto versehentlich in „Torino - fiera“, steht auf der Karte Turin. In der letzten Zeile ist der Ort als „vermutet“ markiert.</li><li>Das Kameradatum schlägt den Namen: Geht die Uhr falsch, ist die Karte falsch.</li><li>Ein Ordner wie „Casa“ (Zuhause) wird zum Anlass, sagt aber nicht, wo.</li><li>Es sind wenige eigens gebaute Tests, keine Messung an einem echten Archiv.</li></ul>
+<h2>Was sich lohnt</h2>
+<p>Ein Name mit <strong>Datum, Ort und Anlass</strong> kostet zehn Sekunden: „2026-08-14 Genf - Urlaub“. Das Archiv muss man nicht neu machen: Es genügt, bei den nächsten anzufangen.</p>
+<p><a href="../../#scarica">Labellula herunterladen</a></p>
+<p><a href="../#de">← Artikel</a></p>
+</main>
+<main class="articolo" lang="es" data-l="es" data-title="El nombre de la carpeta vale oro · Labellula">
+<div class="occhiello">artículo</div><h1>El nombre de la carpeta vale oro</h1><p class="intro">Cómo decide Labellula dónde y cuándo se hizo una foto</p><p class="firma">Textos y análisis by Dino Baldi · Labellula 0.4.4 · pruebas de diciembre de 2026</p>
+<p>«DCIM», «100APPLE», «Carpeta nueva (3)». O bien «2022-05-12 ctrlalt.museum Pavia - inaugurazione». La foto de dentro es la misma, pero en el segundo caso alguien ya ha hecho la mitad de la catalogación. He puesto la misma imagen en carpetas distintas para ver qué cambia en su ficha.</p>
+<figure><img src="img/c64.jpg" alt="La foto de la prueba: un Commodore 64" loading="lazy"><figcaption>La foto de la prueba: un Commodore 64</figcaption></figure>
+<h2>Tres testigos</h2>
+<p>Para el lugar y la fecha, Labellula escucha, en orden de cuánto se fía:</p>
+<ul><li><strong>El GPS</strong> de la foto, comparado con una lista de localidades que está en el ordenador.</li><li><strong>La fecha de la cámara</strong>, escrita en el archivo (EXIF).</li><li><strong>El nombre de la carpeta</strong>, y si no hay otra cosa, el del archivo.</li></ul>
+<p>La ficha dice siempre quién ha hablado: «del GPS», «de EXIF», «de la carpeta».</p>
+<h2>La prueba</h2>
+<p>La foto tiene la fecha de la cámara (12 de mayo de 2022) y ningún GPS. La copié en varias carpetas y dejé trabajar solo al procesador.</p>
+<div class="scorri"><table><tr><th>Carpeta</th><th>Lugar</th><th>Ocasión</th></tr><tr><td>DCIM/100APPLE</td><td>no determinable</td><td>Commodore (del nombre del archivo)</td></tr><tr><td>Canon</td><td>no determinable</td><td>Commodore (del nombre del archivo)</td></tr><tr><td>Casa</td><td>no determinable</td><td>Casa</td></tr><tr><td>2022-05-12 ctrlalt.museum Pavia - inaugurazione</td><td>Pavía (de la carpeta)</td><td>ctrlalt.museum Pavia - inaugurazione</td></tr><tr><td>2024-02-04 Torino - fiera</td><td>Turín (de la carpeta)</td><td>Torino - fiera</td></tr></table></div>
+<p>La fila de «Canon» parece trivial y no lo es: Canon es también un municipio francés. Labellula conoce las marcas más comunes y no las confunde con lugares. Lo señaló uno de los primeros probadores.</p>
+<h2>Cuando los testigos discrepan</h2>
+<p>En la carpeta «2024-02-04 Torino - fiera» («fiera» significa feria) la fecha del nombre no coincide con la de la cámara. Labellula conserva la fecha EXIF y anota al final de la ficha que ambas discrepan: quizá el reloj estaba mal, quizá la foto se archivó más tarde.</p>
+<p>Después añadí a una copia un GPS artificial, en Pavía, y la puse en «2022-05-12 gita a Torino» (excursión a Turín). Ganó el GPS: lugar Pavía, ocasión «gita a Torino». Aquí el nombre de la carpeta cuenta el acontecimiento y no el sitio.</p>
+<h2>Dónde puede haber errores</h2>
+<ul><li>Sin GPS se cree el lugar de la carpeta. Si una foto hecha en Pavía acaba por error en «Torino - fiera», la ficha dirá Turín. En la última línea el lugar figura como «presunto».</li><li>La fecha de la cámara gana al nombre: si el reloj está mal, la ficha está mal.</li><li>Una carpeta como «Casa» se convierte en una ocasión, pero no dice dónde.</li><li>Son pocas pruebas hechas a propósito, no una medición sobre un archivo real.</li></ul>
+<h2>Qué conviene hacer</h2>
+<p>Un nombre con <strong>fecha, lugar y ocasión</strong> cuesta diez segundos: «2026-08-14 Ginebra - vacaciones». No hace falta rehacer el archivo: basta empezar por las próximas.</p>
+<p><a href="../../#scarica">Descargar Labellula</a></p>
+<p><a href="../#es">← Artículos</a></p>
+</main>
+<script>
+const LS=["it", "en", "fr", "de", "es"],sel=document.getElementById('lingua');
+function lingua(l){if(!LS.includes(l))l=LS.includes('en')?'en':LS[0];sel.value=l;document.documentElement.lang=l;
+ document.querySelectorAll('main[data-l]').forEach(m=>{m.hidden=m.dataset.l!==l;if(!m.hidden)document.title=m.dataset.title})}
+function daHash(){let l=location.hash.slice(1,3);if(!LS.includes(l)){try{l=localStorage.getItem('labellula.lingua')}catch(e){}l=l||(navigator.language||'it').slice(0,2)}lingua(l)}
+sel.onchange=()=>{try{localStorage.setItem('labellula.lingua',sel.value)}catch(e){}history.replaceState(null,'','#'+sel.value);lingua(sel.value)};
+addEventListener('hashchange',daHash);daHash();
+</script></body></html>
