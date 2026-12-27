@@ -1,6 +1,5 @@
 """Parti comuni di SEO/GEO per labellula.it, usate da genera_sito.py e articoli/genera.py.
-Un indirizzo per lingua (/ italiano, /en/ ...). Arrivando da fuori sulla pagina italiana si passa alla lingua
-del browser (o a quella scelta), esclusi i motori di ricerca; negli altri casi solo un avviso discreto."""
+Un indirizzo per lingua (/ italiano, /en/ ...). Nessun redirect per lingua del browser: solo un avviso discreto."""
 import html, json, os, subprocess
 
 D = os.path.dirname(os.path.abspath(__file__))
@@ -62,10 +61,7 @@ def script(pag, l, lingue):
             "function u(x){return B+(x==='it'?'':x+'/')}" + inoltro +
             "var k='labellula.lingua',p;try{p=localStorage.getItem(k)}catch(e){}p=p||(navigator.language||'').slice(0,2);"
             "function salva(x){try{localStorage.setItem(k,x)}catch(e){}}"
-            + ("if(p!==L&&LS.indexOf(p)>=0&&location.hash!=='#it'&&document.referrer.indexOf(location.origin+'/')!==0"
-               "&&!/bot|crawl|spider|slurp|google|bing|gpt|perplexity|lighthouse|facebookexternal|preview/i.test(navigator.userAgent)){location.replace(u(p)+location.search+location.hash);return}"
-               if l == "it" else "") +
-            "document.addEventListener('click',function(e){var h=e.target.closest&&e.target.closest('a[hreflang]');"
+            +             "document.addEventListener('click',function(e){var h=e.target.closest&&e.target.closest('a[hreflang]');"
             "if(h)salva(h.hreflang)});"
             "addEventListener('DOMContentLoaded',function(){var s=document.getElementById('lingua');"
             "if(!s.options.length)LS.forEach(function(x){s.add(new Option(" + j(NOMI) + "[x],x))});"
