@@ -201,3 +201,8 @@ footer a { color: var(--tenue); }
 .appare.vista { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .appare { opacity: 1; transform: none; } html { scroll-behavior: auto; } .finestra { transform: none; } }
 @media (prefers-color-scheme: dark) { .marchio img { background: #e8f3f2; border-radius: 9px; padding: 2px; } }
+
+/* lingue: avviso discreto e link alle altre versioni */
+.avviso-lingua { position: fixed; right: 12px; bottom: 12px; z-index: 50; margin: 0; padding: 8px 14px; font-size: .9rem; background: Canvas; color: CanvasText; border: 1px solid #8884; border-radius: 10px; box-shadow: 0 4px 18px #0003; color-scheme: light dark; }
+.avviso-lingua button { margin-left: 10px; border: 0; background: none; color: inherit; font-size: 1.1rem; cursor: pointer; }
+.altre-lingue { text-align: center; font-size: .85rem; margin: 18px 0; }

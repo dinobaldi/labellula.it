@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labellula · vos archives photo, enfin retrouvables</title>
+<meta name="theme-color" content="#0b7a75">
+<link rel="icon" type="image/svg+xml" href="/img/labellula-marchio.svg">
+<link rel="stylesheet" href="/assets/stile.css">
+<script src="/assets/lingue.js" defer></script><!--seo-->
+<meta name="description" content="Labellula regarde chaque photo avec une intelligence artificielle qui tourne sur votre ordinateur, écrit une fiche lisible à côté de l&#x27;image et vous permet de chercher…">
+<link rel="canonical" href="https://labellula.it/fr/">
+<link rel="alternate" hreflang="it" href="https://labellula.it/">
+<link rel="alternate" hreflang="en" href="https://labellula.it/en/">
+<link rel="alternate" hreflang="fr" href="https://labellula.it/fr/">
+<link rel="alternate" hreflang="de" href="https://labellula.it/de/">
+<link rel="alternate" hreflang="es" href="https://labellula.it/es/">
+<link rel="alternate" hreflang="x-default" href="https://labellula.it/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Labellula">
+<meta property="og:title" content="Labellula · vos archives photo, enfin retrouvables">
+<meta property="og:description" content="Labellula regarde chaque photo avec une intelligence artificielle qui tourne sur votre ordinateur, écrit une fiche lisible à côté de l&#x27;image et vous permet de chercher…">
+<meta property="og:image" content="https://labellula.it/img/anteprima-social.png">
+<meta property="og:url" content="https://labellula.it/fr/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://labellula.it/#dino", "name": "Dino Baldi", "url": "https://github.com/dinobaldi"}, {"@type": "SoftwareApplication", "@id": "https://labellula.it/#labellula", "name": "Labellula", "url": "https://labellula.it/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "license": "https://www.gnu.org/licenses/agpl-3.0.html", "downloadUrl": "https://github.com/dinobaldi/labellula/releases/latest", "sameAs": ["https://github.com/dinobaldi/labellula"], "image": "https://labellula.it/img/anteprima-social.png", "author": {"@id": "https://labellula.it/#dino"}, "inLanguage": ["it", "en", "fr", "de", "es"]}, {"@type": "WebPage", "@id": "https://labellula.it/fr/#pagina", "url": "https://labellula.it/fr/", "name": "Labellula · vos archives photo, enfin retrouvables", "description": "Labellula regarde chaque photo avec une intelligence artificielle qui tourne sur votre ordinateur, écrit une fiche lisible à côté de l'image et vous permet de chercher…", "inLanguage": "fr", "about": {"@id": "https://labellula.it/#labellula"}}]}</script>
+<script>(function(){var L='fr',LS=["it", "en", "fr", "de", "es"],A={"it": "Questa pagina è anche in italiano", "en": "This page is also available in English", "fr": "Cette page existe aussi en français", "de": "Diese Seite gibt es auch auf Deutsch", "es": "Esta página también está en español"},B='/';function u(x){return B+(x==='it'?'':x+'/')}var k='labellula.lingua',p;try{p=localStorage.getItem(k)}catch(e){}p=p||(navigator.language||'').slice(0,2);function salva(x){try{localStorage.setItem(k,x)}catch(e){}}document.addEventListener('click',function(e){var h=e.target.closest&&e.target.closest('a[hreflang]');if(h)salva(h.hreflang)});addEventListener('DOMContentLoaded',function(){var s=document.getElementById('lingua');if(!s.options.length)LS.forEach(function(x){s.add(new Option({"it": "Italiano", "en": "English", "fr": "Français", "de": "Deutsch", "es": "Español"}[x],x))});s.value=L;s.onchange=function(){salva(s.value);location.href=u(s.value)};if(p===L||LS.indexOf(p)<0)return;var d=document.createElement('p');d.lang=p;d.className='avviso-lingua';var a=document.createElement('a');a.href=u(p);a.textContent=A[p]+' →';a.onclick=function(){salva(p)};var c=document.createElement('button');c.textContent='×';c.setAttribute('aria-label','Chiudi / Close');c.onclick=function(){d.remove()};d.appendChild(a);d.appendChild(c);document.body.appendChild(d)})})();</script>
+<!--/seo--></head>
+<body>
+
+<header class="barra">
+  <div class="larg">
+    <a class="marchio" href="#"><img src="/img/labellula-marchio.svg" alt="">Labellula</a>
+    <nav aria-label="Sezioni">
+      <a href="#perche" data-t="nav-perche">Pourquoi</a>
+      <a href="#funzioni" data-t="nav-funzioni">Fonctions</a>
+      <a href="#musei" data-t="nav-musei">Pour les musées</a>
+      <a href="#museo" data-t="nav-museo">ctrlalt.museum</a>
+      <a href="/articoli/fr/" data-t="nav-articoli">Articles</a>
+      <a href="#scarica" data-t="nav-scarica">Télécharger</a>
+    </nav>
+    <select id="lingua" class="lingua" aria-label="Lingua"></select>
+  </div>
+</header>
+
+<main>
+<!-- ═══ EROE ═══ -->
+<section class="eroe">
+  <div class="larg eroe-griglia">
+    <div>
+      <div class="occhiello" data-t="eroe-occhiello">Logiciel libre · Made in Italy</div>
+      <h1 data-t="eroe-titolo">Vos archives photo, <span class="acc">enfin retrouvables.</span></h1>
+      <p class="intro" data-t="eroe-intro">Labellula regarde chaque photo avec une intelligence artificielle qui tourne <b>sur votre ordinateur</b>, écrit une fiche lisible à côté de l'image et vous permet de chercher dans toutes vos archives comme dans un moteur de recherche. Avec les normes des musées.</p>
+      <div class="azioni">
+        <a class="btn pieno" href="#scarica" data-t="eroe-scarica">Télécharger gratuitement</a>
+        <a class="btn" href="https://github.com/dinobaldi/labellula" target="_blank" rel="noopener" data-t="eroe-github">Code sur GitHub ↗</a>
+      </div>
+      <div class="distintivi">
+        <span data-t="d-locale">en local</span><span data-t="d-lingue">5 langues</span><span>ICCD 4.00 · IPTC/XMP</span><span>AGPL-3.0</span><span class="it">Made in Italy</span>
+      </div>
+      <a class="nata" href="https://ctrlalt.museum/" target="_blank" rel="noopener">
+        <img src="/img/ctrlalt-museum-verde.png" alt="Ctrl+Alt Museum">
+        <span data-t="eroe-nata">Née pour cataloguer la collection de <b>ctrlalt.museum</b>, le musée de l'informatique de Pavie</span>
+      </a>
+    </div>
+    <div class="finestra appare">
+      <div class="punti"><i></i><i></i><i></i></div>
+      <img src="/img/app-ricerca.jpg" alt="La recherche de Labellula sur les archives de démonstration de ctrlalt.museum" data-t-alt="alt-ricerca" width="1440" height="900">
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PERCHÉ: IL MUSEO ═══ -->
+<section class="blocco" id="perche">
+  <div class="larg storia">
+    <div class="appare">
+      <div class="occhiello" data-t="perche-occhiello">Pourquoi elle existe</div>
+      <h2 data-t="perche-titolo">Des milliers de jalons de l'histoire de l'informatique. Et personne ne retrouvait les photos.</h2>
+      <p data-t="perche-p1">Au <a href="https://ctrlalt.museum/" target="_blank" rel="noopener"><b>ctrlalt.museum</b></a> de Pavie, plus de 1 500 objets ont fait l'histoire de l'informatique : de l'<b>Olivetti Programma 101</b>, le premier ordinateur personnel, au Commodore PET, d'Apple à Sinclair, des consoles japonaises aux instruments de laboratoire. Chaque pièce est photographiée, lors des installations, des expositions, des restaurations.</p>
+      <p data-t="perche-p2">Photographier est facile, cataloguer non. Les photos finissaient dans des dossiers nommés <code>IMG_4178.HEIC</code>, et retrouver « celle du Commodore à l'inauguration » était impossible. C'est ainsi que, parmi les bénévoles de l'association <b>comPVter</b>, est née Labellula : un programme qui regarde les photos à notre place, reconnaît l'ordinateur, lit les inscriptions et rédige la fiche.</p>
+      <blockquote data-t="perche-citazione">Le nom vient de <i>label</i>, étiquette, et <i>libellula</i>, libellule en italien : une libellule à moitié transformée en lettres. Aujourd'hui Labellula catalogue aussi des archives familiales, des rédactions et des entreprises, mais son premier client reste le musée.</blockquote>
+    </div>
+    <div class="mosaico appare">
+      <figure class="m1"><img src="/img/p101.jpg" alt="Olivetti Programma 101" loading="lazy"><figcaption><b>Olivetti Programma 101</b><span data-t="cap-p101">1965 · le premier ordinateur personnel, italien</span></figcaption></figure>
+      <figure class="m2"><img src="/img/apple2c.jpg" alt="Apple IIc" loading="lazy"><figcaption><b>Apple IIc</b>1984</figcaption></figure>
+      <figure class="m3"><img src="/img/pet2001.jpg" alt="Commodore PET 2001" loading="lazy"><figcaption><b>Commodore PET 2001</b>1977</figcaption></figure>
+      <figure class="m4"><img src="/img/zxspectrum.jpg" alt="Sinclair ZX Spectrum" loading="lazy"><figcaption><b>Sinclair ZX Spectrum</b>1982</figcaption></figure>
+      <figure class="m5"><img src="/img/c64.jpg" alt="Commodore 64" loading="lazy"><figcaption><b>Commodore 64</b>1982</figcaption></figure>
+      <figure class="m6"><img src="/img/famicom.jpg" alt="Nintendo Famicom Disk System" loading="lazy"><figcaption><b>Famicom Disk System</b>1986</figcaption></figure>
+      <figure class="m7"><img src="/img/ibm5114.jpg" alt="IBM 5114" loading="lazy"><figcaption><b>IBM 5114</b><span data-t="cap-ibm">unité de disquettes, collection comPVter</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DALLA FOTO ALLA SCHEDA ═══ -->
+<section class="blocco alterna">
+  <div class="larg">
+    <div class="occhiello" data-t="es-occhiello">De la photo à la fiche</div>
+    <h2 data-t="es-titolo">Une photo entre, une fiche sort. En quelques secondes.</h2>
+    <p class="intro" data-t="es-intro">Chaque information indique sa source : le dossier, les données EXIF, le GPS, ou déduite de l'image. Le modèle propose, une personne décide.</p>
+    <div class="foto-scheda appare">
+      <img src="/img/pet2001.jpg" alt="Commodore PET 2001 esposto a ctrlalt.museum" loading="lazy">
+      <dl class="scheda">
+        <dt data-t="sk-titolo">TITRE</dt><dd data-t="sk-titolo-v">Commodore PET 2001 exposé lors d'un événement à Pavie</dd>
+        <dt data-t="sk-descr">DESCRIPTION</dt><dd data-t="sk-descr-v">Au premier plan, un Commodore PET 2001 Series avec clavier intégré, écran monochrome et panneau noir…</dd>
+        <dt data-t="sk-testi">TEXTES VISIBLES</dt><dd>commodore, CBM™, professional computer, 2001 Series, 1977 – 1987, PET</dd>
+        <dt data-t="sk-luogo">LIEU ET PÉRIODE</dt><dd data-t="sk-luogo-v">Pavie, Lombardie, Italie <span class="fonte">(du dossier)</span> ; 12 mai 2022, après-midi <span class="fonte">(EXIF)</span></dd>
+        <dt data-t="sk-occ">OCCASION</dt><dd data-t="sk-occ-v">inauguration d'une exposition au ctrlalt.museum <span class="fonte">(du dossier)</span></dd>
+        <dt data-t="sk-parole">MOTS-CLÉS</dt><dd data-t="sk-parole-v">Commodore PET, ordinateur vintage, exposition, musée, Pavie</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FUNZIONI ═══ -->
+<section class="blocco" id="funzioni">
+  <div class="larg">
+    <div class="occhiello" data-t="fn-occhiello">Fonctions</div>
+    <h2 data-t="fn-titolo">Tout ce qu'il faut pour retrouver une photo</h2>
+    <div class="griglia">
+      <div class="carta foto appare"><img src="/img/ultraman.jpg" alt="Dischetto Famicom di Ultraman" loading="lazy"><div class="dentro">
+        <h3 data-t="fn1-t">Lit les inscriptions, même en japonais</h3><p data-t="fn1-p">Marques, modèles, panneaux, numéros de série : ULTRAMAN, ウルトラマン, ©BANDAI 1986, NINTENDO. Tout devient cherchable.</p></div></div>
+      <div class="carta foto appare"><img src="/img/museo-interno.jpg" alt="Sala espositiva di ctrlalt.museum" loading="lazy"><div class="dentro">
+        <h3 data-t="fn2-t">Les noms de dossiers valent de l'or</h3><p data-t="fn2-p"><code>2022-05-12 ctrlalt.museum Pavia - inaugurazione</code> est déjà un catalogage : Labellula le lit et le vérifie avec la date et le GPS, sur 145 000 lieux hors ligne.</p></div></div>
+      <div class="carta foto appare"><img src="/img/oscilloscopio.jpg" alt="Oscilloscopio LeCroy del laboratorio" loading="lazy"><div class="dentro">
+        <h3 data-t="fn3-t">Recherche par mots et par sens</h3><p data-t="fn3-p">« voiture rouge » trouve aussi « spider couleur flamme ». Filtres par années, dossier, personne, appareil (téléphone, appareil photo, drone, télescope…), netteté et résolution ; réponses en moins de 0,1 seconde sur 27 000 fiches, même depuis le téléphone.</p></div></div>
+      <div class="carta appare"><div class="ico">🔒</div><h3 data-t="fn4-t">Vos photos restent à vous</h3><p data-t="fn4-p">En local, aucune photo ne quitte l'ordinateur. Pas de cloud, pas d'abonnement. Les fiches sont des fichiers texte à côté des photos : tout programme les lit, et elles survivent à Labellula.</p></div>
+      <div class="carta appare"><div class="ico">💬</div><h3 data-t="fn5-t">Interrogez vos archives</h3><p data-t="fn5-p">« Quand sommes-nous allés à Turin ? » Labellula répond en citant les photos. Et chaque fiche se corrige depuis la page, sans jamais être réécrite.</p></div>
+      <div class="carta appare"><div class="ico">✨</div><h3 data-t="fn6-t">Qualité et doublons</h3><p data-t="fn6-p">Résolution et netteté dans chaque fiche, la meilleure photo de chaque groupe de doublons, texte alternatif pour l'accessibilité, export CSV.</p></div>
+      <div class="carta appare"><div class="ico">🧠</div><h3 data-t="fn7-t">Reconnaît les sujets</h3><p data-t="fn7-p">Races de chiens et de chats, fleurs, oiseaux, voitures et motos, machines de bureau et ordinateurs anciens : le processeur les reconnaît, sans carte graphique.</p></div>
+      <div class="carta appare"><div class="ico">🌍</div><h3 data-t="fn8-t">En cinq langues</h3><p data-t="fn8-p">Interface et fiches en Italiano, English, Français, Deutsch et Español. La recherche par sens fonctionne même d'une langue à l'autre.</p></div>
+      <div class="carta appare"><div class="ico">📖</div><h3 data-t="fn9-t">Famille et livres photo <small>(nouveau en 0.4)</small></h3><p data-t="fn9-p">Arbre généalogique guidé par des questions, visages reconnus et fiches indiquant qui est là, avec le lien de parenté et l'âge. Tout en local, même sans carte graphique. Et un dossier de travail pour le livre de famille.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COME FUNZIONA ═══ -->
+<section class="blocco alterna" id="come">
+  <div class="larg">
+    <div class="occhiello" data-t="come-occhiello">Comment ça marche</div>
+    <h2 data-t="come-titolo">Six étapes, toutes sur votre ordinateur</h2>
+    <div class="passi">
+      <div class="passo appare"><b data-t="p1">La photo</b><small data-t="p1s">JPG, HEIC, PNG</small></div>
+      <div class="passo appare"><b data-t="p2">Copie réduite</b><small data-t="p2s">l'original n'est jamais modifié</small></div>
+      <div class="passo appare"><b data-t="p3">Un modèle qui voit</b><small>Qwen-VL · Ollama</small></div>
+      <div class="passo appare"><b data-t="p4">La fiche</b><small data-t="p4s">du texte à côté de la photo</small></div>
+      <div class="passo appare"><b data-t="p5">L'index</b><small>SQLite · bge-m3</small></div>
+      <div class="passo appare"><b data-t="p6">La page</b><small data-t="p6s">dans le navigateur, même sur téléphone</small></div>
+    </div>
+    <div class="due">
+      <ul class="spunte">
+        <li data-t="c1">Windows, macOS et Linux : l'installateur vérifie d'abord le matériel et estime le nombre d'heures nécessaires</li>
+        <li data-t="c2">Modèles libres téléchargés une seule fois : aucun service cloud</li>
+        <li data-t="c3">Environ 700 photos par heure avec une RTX 3080 Ti ; la partie de base fonctionne aussi sur le seul processeur</li>
+        <li data-t="c4">Reconnaissance des visages facultative, toujours et uniquement en local</li>
+        <li data-t="c5">Archives de démonstration avec les photos de ctrlalt.museum : on essaie tout de suite, même sans carte graphique</li>
+      </ul>
+      <img class="appare" src="/img/app-filtri.jpg" alt="Filtres et résultats de Labellula" data-t-alt="alt-filtri" loading="lazy" style="border-radius:16px;border:1px solid var(--bordo);box-shadow:var(--ombra)">
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MUSEI ═══ -->
+<section class="blocco" id="musei">
+  <div class="larg due">
+    <div class="appare">
+      <div class="occhiello" data-t="mu-occhiello">Pour les musées, archives et collections</div>
+      <h2 data-t="mu-titolo">Elle parle la langue du catalogage</h2>
+      <p data-t="mu-p1">Labellula prépare des <b>brouillons de fiches selon les normes ICCD 4.00</b> du ministère italien de la Culture : <b>F – Photographie</b>, quand le bien est la photo, et <b>PST – Patrimoine scientifique et technique</b>, quand la photo documente un objet. Avec les sigles, vocabulaires contrôlés et champs obligatoires officiels.</p>
+      <p data-t="mu-p2">Le profil « musée » utilise la terminologie du catalogage, et les métadonnées <b>IPTC/XMP</b> arrivent dans Lightroom, digiKam et les logiciels de gestion. Les champs que seule l'institution peut remplir restent « à compléter » : le catalogueur décide.</p>
+      <a class="btn" href="https://iccd.cultura.gov.it/it/normative" target="_blank" rel="noopener" data-t="mu-iccd">Normes ICCD ↗</a>
+    </div>
+    <div class="pst appare">
+      <div class="tit"><span data-t="pst-tit">Brouillon de fiche PST à partir de la photo</span><small>ICCD PST 4.00</small></div>
+      <div class="riga"><b>OGTD</b><span data-t="pst-1">Définition</span><em data-t="pst-1v">oscilloscope numérique portable</em></div>
+      <div class="riga"><b>OGDN</b><span data-t="pst-2">Dénomination</span><em>WaveAce 214</em></div>
+      <div class="riga"><b>AUTN</b><span data-t="pst-3">Fabricant</span><em>LeCroy</em></div>
+      <div class="riga"><b>MTCM</b><span data-t="pst-4">Matière</span><em data-t="pst-4v">plastique et métal</em></div>
+      <div class="riga"><b>MTCT</b><span data-t="pst-5">Technique</span><em data-t="pst-5v">numérique avec écran LCD</em></div>
+      <div class="riga"><b>ISEI</b><span data-t="pst-6">Inscriptions</span><em>LeCroy, WAVEACE 214, 100 MHz…</em></div>
+      <div class="riga"><b>FTAP</b><span data-t="pst-7">Documentation</span><em data-t="pst-7v">photographie numérique</em></div>
+      <div class="riga da"><b>NCTN</b><span data-t="pst-8">Codes de l'institution</span><i data-t="pst-8v">[à compléter]</i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SENZA GPU E CREDITI ═══ -->
+<section class="blocco alterna" id="remota">
+  <div class="larg due">
+    <img class="appare" src="/img/app-remota.jpg" alt="Fenêtre du traitement à distance" data-t-alt="alt-remota" loading="lazy" style="border-radius:16px;border:1px solid var(--bordo);box-shadow:var(--ombra);margin-inline:auto">
+    <div class="appare">
+      <div class="occhiello" data-t="re-occhiello">Sans carte graphique</div>
+      <h2 data-t="re-titolo">Chaque photo décrite aide le musée</h2>
+      <p data-t="re-p1">Pas de carte graphique adaptée ? Avec le <b>traitement à distance</b> <i>(expérimental)</i>, les photos sont décrites par les GPU de bénévoles : seule une copie réduite part, sans EXIF, GPS ni noms de dossiers, et elle n'est pas conservée. La fiche revient aussitôt sur votre PC, et la recherche reste gratuite et locale.</p>
+      <p data-t="re-p2">Les crédits sont <b>offerts avec un don à ctrlalt.museum</b> : 1 crédit = 1 photo décrite, les erreurs ne coûtent rien.</p>
+      <table class="crediti">
+        <thead><tr><th data-t="cr-don">Don</th><th data-t="cr-foto">Photos offertes</th></tr></thead>
+        <tbody><tr><td>5 €</td><td>500</td></tr><tr><td>45 €</td><td>5.000</td></tr><tr><td>90 €</td><td>10.000</td></tr><tr><td>150 €</td><td>20.000</td></tr></tbody>
+      </table>
+      <div class="azioni"><a class="btn museo" href="https://ctrlalt.museum/ctrlalter/" target="_blank" rel="noopener" data-t="re-dona">Faire un don à ctrlalt.museum ↗</a></div>
+      <p style="margin-top:14px;font-size:.9rem;color:var(--tenue)" data-t="re-nota">Motif « Labellula », puis écrivez à <a href="mailto:dino.baldi@gmail.com?subject=Labellula%20-%20cr%C3%A9dits">dino.baldi@gmail.com</a> : vous recevez un code valable 365 jours.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTRLALT.MUSEUM ═══ -->
+<section class="blocco museo" id="museo">
+  <div class="larg">
+    <div class="museo-testa">
+      <img src="/img/ctrlalt-museum-verde.png" alt="Ctrl+Alt Museum">
+      <div><div class="occhiello" data-t="ms-occhiello">Venez nous voir</div>
+      <h2 data-t="ms-titolo">ctrlalt.museum, le musée de l'informatique de Pavie</h2></div>
+    </div>
+    <p class="intro" data-t="ms-intro">Dans l'ancienne filature de coton Dionigi Ghisio, à cinq minutes à pied de la gare, l'association culturelle <b>comPVter</b> a construit l'un des musées de l'informatique les plus riches d'Italie : ordinateurs, consoles, bornes d'arcade, machines à écrire et calculatrices. Des pièces à regarder, mais aussi à allumer et à utiliser. Labellula est notre façon de les raconter, et de les soutenir.</p>
+    <div class="numeri">
+      <div><b>1.500+</b><span data-t="n1">objets exposés</span></div>
+      <div><b>1.800 m²</b><span data-t="n2">d'espace d'exposition</span></div>
+      <div><b>~4.000</b><span data-t="n3">visiteurs par an</span></div>
+      <div><b>2008</b><span data-t="n4">naissance de l'association comPVter</span></div>
+    </div>
+    <div class="galleria appare">
+      <img src="/img/museo-soppalco.jpg" alt="La sala espositiva vista dal soppalco" loading="lazy">
+      <img src="/img/museo-schermi.jpg" alt="Postazioni con computer d'epoca" loading="lazy">
+      <img src="/img/museo-insegna.jpg" alt="L'insegna di Ctrl+Alt Museum" loading="lazy">
+      <img src="/img/zxspectrum.jpg" alt="Sinclair ZX Spectrum" loading="lazy">
+      <img src="/img/famicom.jpg" alt="Famicom Disk System" loading="lazy">
+    </div>
+    <div class="visita">
+      <div><h3 data-t="v1-t">Visite</h3><p data-t="v1-p">Samedi et dimanche, 9h00–12h30 et 14h00–17h30, sur réservation (au moins un jour ouvrable avant).</p><p><b>Via Riviera 39, 27100 Pavia</b></p></div>
+      <div><h3 data-t="v2-t">Écoles et familles</h3><p data-t="v2-p">Visites guidées et ateliers pour les classes, événements, et espaces pour les entreprises : coworking, team building, location.</p><p><a href="https://ctrlalt.museum/ticket/" target="_blank" rel="noopener" data-t="v2-a">Billets et réservations ↗</a></p></div>
+      <div><h3 data-t="v3-t">Soutenez le musée</h3><p data-t="v3-p">Devenez ConTRoLALTer : carte de membre, catalogue, visites. Et aidez à garder allumés les ordinateurs qui ont fait l'histoire.</p><p><a href="https://ctrlalt.museum/ctrlalter/" target="_blank" rel="noopener" data-t="v3-a">Devenir ConTRoLALTer ↗</a></p></div>
+    </div>
+    <div class="social">
+      <a href="https://ctrlalt.museum/" target="_blank" rel="noopener">ctrlalt.museum ↗</a>
+      <a href="https://www.instagram.com/ctrl_alt_museum/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/ctrlaltmuseum/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.youtube.com/channel/UCsFdgIjuvPejBteQGV08hvg/videos" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.linkedin.com/company/ctrl-alt-museum/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://ctrlalt.museum/compvter/" target="_blank" rel="noopener" data-t="ms-compvter">Association comPVter ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ VERSIONI E SCARICA ═══ -->
+<section class="blocco" id="scarica">
+  <div class="larg">
+    <div class="occhiello" data-t="ve-occhiello">Versions</div>
+    <h2 data-t="ve-titolo">Elle grandit avec les idées de ses utilisateurs</h2>
+    <div class="versioni">
+      <div class="versione appare"><span class="ver">0.2</span><h3 style="margin-top:14px" data-t="ve2-t">Les bases</h3>
+        <ul><li data-t="ve2-1">fiches en 5 langues</li><li data-t="ve2-2">recherche par mots et par sens</li><li data-t="ve2-3">installateur Windows, macOS, Linux</li><li data-t="ve2-4">recherche depuis le téléphone</li></ul></div>
+      <div class="versione appare"><span class="ver" data-t="ve3-ver">0.3</span><h3 style="margin-top:14px" data-t="ve3-t">Musées et sans GPU</h3>
+        <ul><li data-t="ve3-1">brouillons de fiches ICCD 4.00, profil musée</li><li data-t="ve3-2">traitement à distance avec crédits</li><li data-t="ve3-3">Corriger, Demander, Suggestions</li><li data-t="ve3-4">XMP, texte alternatif, doublons</li></ul></div>
+      <div class="versione ora appare"><span class="ver" data-t="ve4-ver">0.4 · disponible</span><h3 style="margin-top:14px" data-t="ve4-t">Famille et sujets</h3>
+        <ul><li data-t="ve4-1">sujets reconnus par le processeur</li><li data-t="ve4-2">visages et arbre généalogique, en local</li><li data-t="ve4-3">📖 Livre : les photos du livre photo</li><li data-t="ve4-4">filtre Appareil et tri des résultats</li></ul></div>
+    </div>
+
+    <div class="scarica appare">
+      <div>
+        <h2 data-t="sc-titolo">Essayez-la : elle est gratuite et libre</h2>
+        <p data-t="sc-p">Téléchargez la dernière version, double-cliquez sur l'installateur et commencez avec les archives de démonstration de ctrlalt.museum. Si elle vous plaît, une étoile sur GitHub aide à la faire connaître.</p>
+        <div class="azioni">
+          <a class="btn" href="https://github.com/dinobaldi/labellula/releases/latest" target="_blank" rel="noopener" data-t="sc-scarica">⬇ Télécharger la 0.4</a>
+          <a class="btn vuoto" href="https://github.com/dinobaldi/labellula/blob/main/docs/GUIDA.md" target="_blank" rel="noopener" data-t="sc-guida">Lire le guide</a>
+        </div>
+      </div>
+      <div class="requisiti">
+        <p data-t="rq-1"><b>Gratuite sur votre PC</b> avec une carte graphique d'environ 12 Go (NVIDIA RTX 3060 12 Go ou plus) ou un Mac Apple Silicon de 16 Go.</p>
+        <p data-t="rq-2"><b>Sans carte graphique</b> elle s'installe quand même : la recherche et les archives fonctionnent, les descriptions passent par le traitement à distance.</p>
+        <p style="margin:0" data-t="rq-3"><b>Prérequis :</b> Python 3.10+, Ollama, un navigateur.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTATTI ═══ -->
+<section class="blocco alterna contatti" id="contatti">
+  <div class="larg">
+    <div class="occhiello" data-t="co-occhiello">Contact</div>
+    <h2 data-t="co-titolo">Une idée, une erreur, un musée à cataloguer ?</h2>
+    <p class="intro" data-t="co-intro">Pour informations, demandes et collaborations, écrivez à Dino. Dans Labellula il y a aussi le bouton 💬 Suggestions : les idées arrivent au développeur, sans compte.</p>
+    <div class="azioni">
+      <a class="btn pieno" href="mailto:dino@compvter.it?subject=Labellula">✉ dino@compvter.it</a>
+      <a class="btn" href="https://github.com/dinobaldi/labellula/issues" target="_blank" rel="noopener" data-t="co-issues">Signaler sur GitHub ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="larg">
+    <div><span data-t="ft-1">Labellula est un projet italien, conçu et développé à Pavie par Dino Baldi pour soutenir ctrlalt.museum.</span><br>
+      <span data-t="ft-2">Logiciel libre sous licence AGPL-3.0</span> · <a href="https://github.com/dinobaldi/labellula">GitHub</a> · <a href="https://github.com/dinobaldi/labellula/blob/main/docs/PRIVACY.md" data-t="ft-privacy">Confidentialité</a></div>
+    <div class="loghi">
+      <a href="https://ctrlalt.museum/" target="_blank" rel="noopener"><img src="/img/ctrlalt-museum-verde.png" alt="Ctrl+Alt Museum"></a>
+      <a href="https://ctrlalt.museum/compvter/" target="_blank" rel="noopener"><img src="/img/compvter.png" alt="Associazione comPVter"></a>
+    </div>
+  </div><!--seo--><p class="altre-lingue">🌐 <a href="/" hreflang="it" lang="it">Italiano</a> · <a href="/en/" hreflang="en" lang="en">English</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/es/" hreflang="es" lang="es">Español</a></p><!--/seo--></footer>
+</body>
+</html>

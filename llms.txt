@@ -1,0 +1,33 @@
+# Labellula
+
+> Labellula cataloga le foto con l'intelligenza artificiale sul tuo computer: schede in italiano, ricerca per significato, bozze ICCD per i musei. Software libero, nato per ctrlalt.museum di Pavia. Gira in locale con Ollama su Windows, macOS e Linux; licenza AGPL-3.0; interfaccia in italiano, inglese, francese, tedesco e spagnolo.
+
+> Labellula looks at every photo with an AI that runs on your own computer, writes a readable record next to the image and lets you search the whole archive like a search engine. With museum standards.
+
+Autore / Author: Dino Baldi (Pavia, Italy).
+- [Codice sorgente e guida / Source code and guide](https://github.com/dinobaldi/labellula)
+- [Ultima versione / Latest release](https://github.com/dinobaldi/labellula/releases/latest)
+
+## Pagine in italiano
+
+- [Chi è in questa foto? · Labellula](https://labellula.it/articoli/chi-e-in-questa-foto/): L'albero genealogico di Labellula: un nome detto una volta, ritrovato in tutto l'archivio
+- [Articoli · Labellula](https://labellula.it/articoli/): Come funziona Labellula, raccontato con prove e limiti.
+- [Il nome della cartella vale oro · Labellula](https://labellula.it/articoli/nome-della-cartella/): Come Labellula decide dove e quando è stata scattata una foto
+- [Senza scheda video · Labellula](https://labellula.it/articoli/senza-scheda-video/): Cosa capisce delle tue foto un computer normale
+- [In arrivo: i viaggi · Labellula](https://labellula.it/articoli/viaggi-in-arrivo/): Le foto di più cartelle rimesse in fila per viaggio, giorno e tappa
+- [Labellula · il tuo archivio fotografico, finalmente ritrovabile](https://labellula.it/): Labellula cataloga le foto con l'intelligenza artificiale sul tuo computer: schede in italiano, ricerca per significato, bozze ICCD per i musei. Software libero, nato per ctrlalt.museum di Pavia.
+
+## Pages in English
+
+- [Who is in this photo? · Labellula](https://labellula.it/articoli/chi-e-in-questa-foto/en/): Labellula's family tree: a name given once, found again across the whole archive
+- [Articles · Labellula](https://labellula.it/articoli/en/): How Labellula works, told with tests and limits.
+- [The folder name is worth gold · Labellula](https://labellula.it/articoli/nome-della-cartella/en/): How Labellula decides where and when a photo was taken
+- [No graphics card · Labellula](https://labellula.it/articoli/senza-scheda-video/en/): What an ordinary computer understands about your photos
+- [Coming soon: trips · Labellula](https://labellula.it/articoli/viaggi-in-arrivo/en/): Photos from several folders lined up again by trip, day and stop
+- [Labellula · your photo archive, searchable at last](https://labellula.it/en/): Labellula looks at every photo with an AI that runs on your own computer, writes a readable record next to the image and lets you search the whole archive like a search…
+
+## Altre lingue / Other languages
+
+- [Français](https://labellula.it/fr/)
+- [Deutsch](https://labellula.it/de/)
+- [Español](https://labellula.it/es/)

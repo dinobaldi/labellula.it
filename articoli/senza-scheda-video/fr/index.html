@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sans carte graphique · Labellula</title>
+<meta name="description" content="Ce qu&#x27;un ordinateur ordinaire comprend de vos photos">
+<link rel="canonical" href="https://labellula.it/articoli/senza-scheda-video/fr/">
+<link rel="alternate" hreflang="it" href="https://labellula.it/articoli/senza-scheda-video/">
+<link rel="alternate" hreflang="en" href="https://labellula.it/articoli/senza-scheda-video/en/">
+<link rel="alternate" hreflang="fr" href="https://labellula.it/articoli/senza-scheda-video/fr/">
+<link rel="alternate" hreflang="de" href="https://labellula.it/articoli/senza-scheda-video/de/">
+<link rel="alternate" hreflang="es" href="https://labellula.it/articoli/senza-scheda-video/es/">
+<link rel="alternate" hreflang="x-default" href="https://labellula.it/articoli/senza-scheda-video/en/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Labellula">
+<meta property="og:title" content="Sans carte graphique">
+<meta property="og:description" content="Ce qu&#x27;un ordinateur ordinaire comprend de vos photos">
+<meta property="og:image" content="https://labellula.it/articoli/senza-scheda-video/img/archivio.jpg">
+<meta property="og:url" content="https://labellula.it/articoli/senza-scheda-video/fr/">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://labellula.it/#dino", "name": "Dino Baldi", "url": "https://github.com/dinobaldi"}, {"@type": "SoftwareApplication", "@id": "https://labellula.it/#labellula", "name": "Labellula", "url": "https://labellula.it/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "license": "https://www.gnu.org/licenses/agpl-3.0.html", "downloadUrl": "https://github.com/dinobaldi/labellula/releases/latest", "sameAs": ["https://github.com/dinobaldi/labellula"], "image": "https://labellula.it/img/anteprima-social.png", "author": {"@id": "https://labellula.it/#dino"}, "inLanguage": ["it", "en", "fr", "de", "es"]}, {"@type": "Article", "@id": "https://labellula.it/articoli/senza-scheda-video/fr/#articolo", "mainEntityOfPage": "https://labellula.it/articoli/senza-scheda-video/fr/", "headline": "Sans carte graphique", "description": "Ce qu'un ordinateur ordinaire comprend de vos photos", "image": "https://labellula.it/articoli/senza-scheda-video/img/archivio.jpg", "inLanguage": "fr", "author": {"@id": "https://labellula.it/#dino"}, "about": {"@id": "https://labellula.it/#labellula"}, "datePublished": "2026-12-23", "dateModified": "2026-12-23"}]}</script>
+<link rel="icon" type="image/svg+xml" href="/img/labellula-marchio.svg"><link rel="stylesheet" href="/assets/stile.css">
+<link rel="stylesheet" href="/articoli/articolo.css">
+<script>(function(){var L='fr',LS=["it", "en", "fr", "de", "es"],A={"it": "Questa pagina è anche in italiano", "en": "This page is also available in English", "fr": "Cette page existe aussi en français", "de": "Diese Seite gibt es auch auf Deutsch", "es": "Esta página también está en español"},B='/articoli/senza-scheda-video/';function u(x){return B+(x==='it'?'':x+'/')}var k='labellula.lingua',p;try{p=localStorage.getItem(k)}catch(e){}p=p||(navigator.language||'').slice(0,2);function salva(x){try{localStorage.setItem(k,x)}catch(e){}}document.addEventListener('click',function(e){var h=e.target.closest&&e.target.closest('a[hreflang]');if(h)salva(h.hreflang)});addEventListener('DOMContentLoaded',function(){var s=document.getElementById('lingua');if(!s.options.length)LS.forEach(function(x){s.add(new Option({"it": "Italiano", "en": "English", "fr": "Français", "de": "Deutsch", "es": "Español"}[x],x))});s.value=L;s.onchange=function(){salva(s.value);location.href=u(s.value)};if(p===L||LS.indexOf(p)<0)return;var d=document.createElement('p');d.lang=p;d.className='avviso-lingua';var a=document.createElement('a');a.href=u(p);a.textContent=A[p]+' →';a.onclick=function(){salva(p)};var c=document.createElement('button');c.textContent='×';c.setAttribute('aria-label','Chiudi / Close');c.onclick=function(){d.remove()};d.appendChild(a);d.appendChild(c);document.body.appendChild(d)})})();</script></head><body>
+<header class="barra"><div class="larg"><a class="marchio" href="/fr/"><img src="/img/labellula-marchio.svg" alt="">Labellula</a>
+<select id="lingua" class="lingua" aria-label="Lingua / Language"></select></div></header>
+<main class="articolo">
+<div class="occhiello">article</div><h1>Sans carte graphique</h1><p class="intro">Ce qu'un ordinateur ordinaire comprend de vos photos</p><p class="firma">Textes et analyse by Dino Baldi · Labellula 0.4.4 · essais de décembre 2026</p>
+<p>Quand on parle d'intelligence artificielle appliquée aux photos, la première question est toujours la même : quelle carte graphique faut-il ? Pour faire rédiger un titre et une description, il en faut vraiment une. Mais une bonne partie de ce qui permet de retrouver une photo se passe de GPU : le processeur suffit.</p>
+<figure><img src="/articoli/senza-scheda-video/img/archivio.jpg" alt="L&#x27;archive de démonstration dans Labellula : 17 photos, 17 fiches" loading="lazy"><figcaption>L'archive de démonstration dans Labellula : 17 photos, 17 fiches</figcaption></figure>
+<h2>Ce qu'écrit le processeur</h2>
+<p>Pour chaque photo, Labellula crée un fichier texte, la fiche, dans le dossier <code>_txt</code> à côté de l'image. Sans carte graphique, il remplit ces rubriques :</p>
+<ul><li><strong>Lieu et période</strong> : à partir du GPS et de la date de prise de vue ; à défaut, à partir du nom du dossier.</li><li><strong>Occasion</strong> : à partir du nom du dossier.</li><li><strong>Personnes</strong> : combien de visages reconnaissables il y a (un petit modèle appelé YuNet).</li><li><strong>Sujets</strong> : chien, fleurs, voiture, ordinateur… (SigLIP, un modèle qui compare l'image à des phrases).</li><li><strong>Aspects photographiques</strong> : orientation, résolution, netteté, exposition.</li></ul>
+<p>Chaque information indique sa provenance : « d'après EXIF », « d'après le dossier », « probable ». Il n'écrit ni titre, ni description, ni textes visibles, ni mots-clés : c'est le travail d'un modèle plus grand, sur une carte graphique à la maison ou, si vous le souhaitez, par le traitement à distance à crédits.</p>
+<h2>Un exemple</h2>
+<figure><img src="/articoli/senza-scheda-video/img/scheda.jpg" alt="La fiche d&#x27;un Commodore PET écrite par le seul processeur" loading="lazy"><figcaption>La fiche d'un Commodore PET écrite par le seul processeur</figcaption></figure>
+<p>De ce Commodore PET, l'ordinateur ne « sait » rien au départ. La date vient de l'appareil photo. Pavie vient du nom du dossier, « 2022-05-12 ctrlalt.museum Pavia - inaugurazione », et la fiche le précise. Le nom de l'ordinateur est ajouté par SigLIP, avec la mention « probable » : en cherchant « Commodore PET », c'est bien cette photo qui sort.</p>
+<p>La morale est peu technologique : nommez bien vos dossiers. C'est le plus beau cadeau à faire à votre archive.</p>
+<h2>Combien de temps il faut</h2>
+<p>J'ai mesuré sur un ordinateur portable de 2019 (Intel i9-9880H, 8 cœurs), sans utiliser la carte graphique. Les photos sont les 17 de démonstration répétées six fois.</p>
+<div class="scorri"><table><tr><th>Photos</th><th>Nombre</th><th>Vitesse</th></tr><tr><td>originales, petites</td><td>102</td><td>7,1 et 7,3 photos par seconde (deux essais)</td></tr><tr><td>agrandies à 4 000 pixels sur le grand côté</td><td>102</td><td>5,1 photos par seconde</td></tr></table></div>
+<p>À ce rythme, 10 000 photos demanderaient environ une demi-heure. C'est une estimation, pas un essai : les photos sont peu nombreuses et répétées, les grandes ont été agrandies et non prises ainsi, et un disque externe lent peut changer beaucoup de choses.</p>
+<h2>Où il se trompe</h2>
+<p>J'ai vérifié les sujets des 17 photos un par un.</p>
+<ul><li><strong>Justes</strong> : Commodore PET, Apple IIc et les deux photos du Famicom, tous marqués « probable ».</li><li><strong>Génériques</strong> : le Commodore 64 n'est qu'un « ordinateur ».</li><li><strong>Faux</strong> : un IBM 5114 est devenu un « IBM PC 5150, probable ». Ce sont deux machines IBM différentes, et ce « probable » est à prendre au sérieux.</li><li><strong>Vides</strong> : pour l'oscilloscope et la nébuleuse, aucun sujet.</li></ul>
+<p>C'est un contrôle à l'œil sur peu de photos, presque toutes d'ordinateurs anciens : ce n'est pas un taux d'erreur. Et les photos de démonstration ne contiennent aucun visage : le comptage des personnes n'est donc pas mis à l'épreuve ici. La fiche peut toujours être corrigée à la main, et Labellula ne réécrit pas les fiches corrigées.</p>
+<h2>Ce qu'il faut</h2>
+<p>Labellula est un logiciel libre pour Windows, macOS et Linux. Sur les ordinateurs qui ne peuvent pas faire tourner le grand modèle, le processeur est le choix automatique : aucun code n'est nécessaire et les photos restent sur l'ordinateur. La première fois, il télécharge les modèles (environ 210 Mo pour les sujets). Sur les Mac Intel qui n'ont que Python 3.14, tout fonctionne sauf les sujets.</p>
+<p><a href="/fr/#scarica">Télécharger Labellula</a></p>
+<p><a href="/articoli/fr/">← Articles</a></p>
+<p class="altre-lingue">🌐 <a href="/articoli/senza-scheda-video/" hreflang="it" lang="it">Italiano</a> · <a href="/articoli/senza-scheda-video/en/" hreflang="en" lang="en">English</a> · <a href="/articoli/senza-scheda-video/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/articoli/senza-scheda-video/es/" hreflang="es" lang="es">Español</a></p>
+</main>
+</body></html>

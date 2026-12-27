@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No graphics card · Labellula</title>
+<meta name="description" content="What an ordinary computer understands about your photos">
+<link rel="canonical" href="https://labellula.it/articoli/senza-scheda-video/en/">
+<link rel="alternate" hreflang="it" href="https://labellula.it/articoli/senza-scheda-video/">
+<link rel="alternate" hreflang="en" href="https://labellula.it/articoli/senza-scheda-video/en/">
+<link rel="alternate" hreflang="fr" href="https://labellula.it/articoli/senza-scheda-video/fr/">
+<link rel="alternate" hreflang="de" href="https://labellula.it/articoli/senza-scheda-video/de/">
+<link rel="alternate" hreflang="es" href="https://labellula.it/articoli/senza-scheda-video/es/">
+<link rel="alternate" hreflang="x-default" href="https://labellula.it/articoli/senza-scheda-video/en/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Labellula">
+<meta property="og:title" content="No graphics card">
+<meta property="og:description" content="What an ordinary computer understands about your photos">
+<meta property="og:image" content="https://labellula.it/articoli/senza-scheda-video/img/archivio.jpg">
+<meta property="og:url" content="https://labellula.it/articoli/senza-scheda-video/en/">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://labellula.it/#dino", "name": "Dino Baldi", "url": "https://github.com/dinobaldi"}, {"@type": "SoftwareApplication", "@id": "https://labellula.it/#labellula", "name": "Labellula", "url": "https://labellula.it/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "license": "https://www.gnu.org/licenses/agpl-3.0.html", "downloadUrl": "https://github.com/dinobaldi/labellula/releases/latest", "sameAs": ["https://github.com/dinobaldi/labellula"], "image": "https://labellula.it/img/anteprima-social.png", "author": {"@id": "https://labellula.it/#dino"}, "inLanguage": ["it", "en", "fr", "de", "es"]}, {"@type": "Article", "@id": "https://labellula.it/articoli/senza-scheda-video/en/#articolo", "mainEntityOfPage": "https://labellula.it/articoli/senza-scheda-video/en/", "headline": "No graphics card", "description": "What an ordinary computer understands about your photos", "image": "https://labellula.it/articoli/senza-scheda-video/img/archivio.jpg", "inLanguage": "en", "author": {"@id": "https://labellula.it/#dino"}, "about": {"@id": "https://labellula.it/#labellula"}, "datePublished": "2026-12-23", "dateModified": "2026-12-23"}]}</script>
+<link rel="icon" type="image/svg+xml" href="/img/labellula-marchio.svg"><link rel="stylesheet" href="/assets/stile.css">
+<link rel="stylesheet" href="/articoli/articolo.css">
+<script>(function(){var L='en',LS=["it", "en", "fr", "de", "es"],A={"it": "Questa pagina è anche in italiano", "en": "This page is also available in English", "fr": "Cette page existe aussi en français", "de": "Diese Seite gibt es auch auf Deutsch", "es": "Esta página también está en español"},B='/articoli/senza-scheda-video/';function u(x){return B+(x==='it'?'':x+'/')}var k='labellula.lingua',p;try{p=localStorage.getItem(k)}catch(e){}p=p||(navigator.language||'').slice(0,2);function salva(x){try{localStorage.setItem(k,x)}catch(e){}}document.addEventListener('click',function(e){var h=e.target.closest&&e.target.closest('a[hreflang]');if(h)salva(h.hreflang)});addEventListener('DOMContentLoaded',function(){var s=document.getElementById('lingua');if(!s.options.length)LS.forEach(function(x){s.add(new Option({"it": "Italiano", "en": "English", "fr": "Français", "de": "Deutsch", "es": "Español"}[x],x))});s.value=L;s.onchange=function(){salva(s.value);location.href=u(s.value)};if(p===L||LS.indexOf(p)<0)return;var d=document.createElement('p');d.lang=p;d.className='avviso-lingua';var a=document.createElement('a');a.href=u(p);a.textContent=A[p]+' →';a.onclick=function(){salva(p)};var c=document.createElement('button');c.textContent='×';c.setAttribute('aria-label','Chiudi / Close');c.onclick=function(){d.remove()};d.appendChild(a);d.appendChild(c);document.body.appendChild(d)})})();</script></head><body>
+<header class="barra"><div class="larg"><a class="marchio" href="/en/"><img src="/img/labellula-marchio.svg" alt="">Labellula</a>
+<select id="lingua" class="lingua" aria-label="Lingua / Language"></select></div></header>
+<main class="articolo">
+<div class="occhiello">article</div><h1>No graphics card</h1><p class="intro">What an ordinary computer understands about your photos</p><p class="firma">Text and analysis by Dino Baldi · Labellula 0.4.4 · tests from December 2026</p>
+<p>When people talk about artificial intelligence and photos, the first question is always the same: which graphics card do I need? To get a written title and description, you really do need one. But a good part of what helps you find a photo again needs no GPU: the processor is enough.</p>
+<figure><img src="/articoli/senza-scheda-video/img/archivio.jpg" alt="The demo archive in Labellula: 17 photos, 17 records" loading="lazy"><figcaption>The demo archive in Labellula: 17 photos, 17 records</figcaption></figure>
+<h2>What the processor writes</h2>
+<p>For every photo Labellula creates a text file, the record, in a <code>_txt</code> folder next to the image. Without a graphics card it fills in these fields:</p>
+<ul><li><strong>Place and period</strong>: from the GPS and the date the photo was taken; if they are missing, from the folder name.</li><li><strong>Occasion</strong>: from the folder name.</li><li><strong>People</strong>: how many recognisable faces there are (a small model called YuNet).</li><li><strong>Subjects</strong>: dog, flowers, car, computer… (SigLIP, a model that compares the image with a set of sentences).</li><li><strong>Photographic aspects</strong>: orientation, resolution, sharpness, exposure.</li></ul>
+<p>Every piece of information says where it comes from: “from EXIF”, “from the folder”, “probable”. It does not write a title, a description, visible text or keywords: those are written by a larger model, on a graphics card at home or, if you wish, through the pay-per-credit remote processing.</p>
+<h2>An example</h2>
+<figure><img src="/articoli/senza-scheda-video/img/scheda.jpg" alt="The record of a Commodore PET written by the processor alone" loading="lazy"><figcaption>The record of a Commodore PET written by the processor alone</figcaption></figure>
+<p>The computer starts out “knowing” nothing about this Commodore PET. The date comes from the camera. Pavia comes from the folder name, “2022-05-12 ctrlalt.museum Pavia - inaugurazione”, and the record says so. The name of the computer is added by SigLIP, marked “probable”: searching for “Commodore PET” brings up exactly this photo.</p>
+<p>The moral is not very technological: name your folders well. It is the biggest gift you can give your archive.</p>
+<h2>How long it takes</h2>
+<p>I measured on a 2019 laptop (Intel i9-9880H, 8 cores), without using the graphics card. The photos are the 17 demo ones repeated six times.</p>
+<div class="scorri"><table><tr><th>Photos</th><th>How many</th><th>Speed</th></tr><tr><td>original, small</td><td>102</td><td>7.1 and 7.3 photos per second (two runs)</td></tr><tr><td>enlarged to 4,000 pixels on the long side</td><td>102</td><td>5.1 photos per second</td></tr></table></div>
+<p>At that pace 10,000 photos would take about half an hour. It is an estimate, not a test: the photos are few and repeated, the large ones were enlarged rather than shot that way, and a slow external disk can change a lot.</p>
+<h2>Where it gets things wrong</h2>
+<p>I checked the subjects of the 17 photos one by one.</p>
+<ul><li><strong>Right</strong>: Commodore PET, Apple IIc and the two Famicom photos, all marked “probable”.</li><li><strong>Generic</strong>: the Commodore 64 is just a “computer”.</li><li><strong>Wrong</strong>: an IBM 5114 became an “IBM PC 5150, probable”. They are two different IBM machines, and that “probable” should be taken seriously.</li><li><strong>Empty</strong>: for the oscilloscope and the nebula it wrote no subject at all.</li></ul>
+<p>This is a check by eye on a few photos, almost all of vintage computers: it is not an error rate. And there are no faces in the demo photos, so people counting is not put to the test here. A record can always be corrected by hand, and Labellula does not rewrite corrected ones.</p>
+<h2>What you need</h2>
+<p>Labellula is free software for Windows, macOS and Linux. On computers that cannot run the large model, the processor is the automatic choice: no code is needed and the photos stay on your computer. The first time it downloads the models (about 210 MB for the subjects). On Intel Macs that only have Python 3.14 everything works except the subjects.</p>
+<p><a href="/en/#scarica">Download Labellula</a></p>
+<p><a href="/articoli/en/">← Articles</a></p>
+<p class="altre-lingue">🌐 <a href="/articoli/senza-scheda-video/" hreflang="it" lang="it">Italiano</a> · <a href="/articoli/senza-scheda-video/fr/" hreflang="fr" lang="fr">Français</a> · <a href="/articoli/senza-scheda-video/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/articoli/senza-scheda-video/es/" hreflang="es" lang="es">Español</a></p>
+</main>
+</body></html>

@@ -1,5 +1,5 @@
-// labellula.it — selezione della lingua, come nell'app: stessa chiave "labellula.lingua" e stessa scelta automatica
-// dal browser. L'italiano è il testo della pagina; qui ci sono le altre lingue. Se manca una voce resta l'italiano.
+// labellula.it — testi nelle altre lingue: genera_sito.py ne ricava le pagine /en/, /fr/, /de/, /es/.
+// L'italiano è il testo di index.html. Nel browser questo file serve solo alla comparsa delle sezioni.
 "use strict";
 const LINGUE = { it: "Italiano", en: "English", fr: "Français", de: "Deutsch", es: "Español" };
 
@@ -315,34 +315,6 @@ es: {
 };
 
 (function () {
-  const sel = document.getElementById("lingua");
-  const originali = new Map();
-  document.querySelectorAll("[data-t]").forEach(el => originali.set(el, el.innerHTML));
-  document.querySelectorAll("[data-t-alt]").forEach(el => originali.set(el, el.alt));
-  const titoloIt = document.title;
-
-  function scelta() {
-    const q = new URLSearchParams(location.search).get("lang");
-    if (q && LINGUE[q]) return q;
-    try { const s = localStorage.getItem("labellula.lingua"); if (s && LINGUE[s]) return s; } catch { /* niente */ }
-    const b = (navigator.language || "it").slice(0, 2).toLowerCase();
-    return LINGUE[b] ? b : "it";
-  }
-  function applica(l) {
-    const d = TESTI[l] || {};
-    document.querySelectorAll("[data-t]").forEach(el => { el.innerHTML = d[el.dataset.t] ?? originali.get(el); });
-    document.querySelectorAll("[data-t-alt]").forEach(el => { el.alt = d[el.dataset.tAlt] ?? originali.get(el); });
-    document.title = d["titolo-pagina"] || titoloIt;
-    document.documentElement.lang = l;
-    sel.value = l;
-  }
-  for (const [k, v] of Object.entries(LINGUE)) sel.add(new Option(v, k));
-  sel.addEventListener("change", () => {
-    try { localStorage.setItem("labellula.lingua", sel.value); } catch { /* niente */ }
-    applica(sel.value);
-  });
-  applica(scelta());
-
   // comparsa morbida delle sezioni
   const os = new IntersectionObserver(v => v.forEach(e => { if (e.isIntersecting) { e.target.classList.add("vista"); os.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
   document.querySelectorAll(".appare").forEach(el => os.observe(el));
