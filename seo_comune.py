@@ -50,6 +50,10 @@ def testa(pag, l, lingue, titolo, descrizione, immagine, nodo):
     return "\n".join(r)
 
 
+# visite: GoatCounter, senza cookie; il dominio davanti al percorso distingue i tre siti
+CONTATORE = '<script>window.goatcounter={path:function(p){return location.host+p}}</script><script data-goatcounter="https://id-lab.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>'
+
+
 def script(pag, l, lingue):
     """nell'italiano inoltra i vecchi #en e ?lang=en; ovunque: selettore e avviso discreto"""
     j = lambda o: json.dumps(o, ensure_ascii=False)
@@ -57,7 +61,7 @@ def script(pag, l, lingue):
     if l == "it":
         inoltro = ("var q=new URLSearchParams(location.search).get('lang'),m=location.hash.match(/^#(en|fr|de|es)$/);"
                    "var x=q||(m&&m[1]);if(x&&x!=='it'&&LS.indexOf(x)>=0){location.replace(u(x));return}")
-    return (f"<script>(function(){{var L='{l}',LS={j(lingue)},A={j(AVVISO)},B='/{pag}';"
+    return CONTATORE + (f"<script>(function(){{var L='{l}',LS={j(lingue)},A={j(AVVISO)},B='/{pag}';"
             "function u(x){return B+(x==='it'?'':x+'/')}" + inoltro +
             "var k='labellula.lingua',p;try{p=localStorage.getItem(k)}catch(e){}p=p||(navigator.language||'').slice(0,2);"
             "function salva(x){try{localStorage.setItem(k,x)}catch(e){}}"
