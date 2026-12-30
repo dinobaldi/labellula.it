@@ -5,6 +5,7 @@ const LINGUE = { it: "Italiano", en: "English", fr: "Français", de: "Deutsch", 
 
 const TESTI = {
 en: {
+  "pod-titolo": "Listen to the podcast", "pod-testo": "“Labellula: you know that photo?”: in under four minutes, what it can do, what it needs and where it goes wrong.", "pod-credito": "Text and analysis by Dino Baldi. Voices generated with artificial intelligence.", "pod-link": "<a class=\"btn pieno\" href=\"https://open.spotify.com/episode/4zsLb1TOQk8rT67UIaV2lh\" target=\"_blank\" rel=\"noopener\">Listen on Spotify ↗</a>", "alt-podcast": "Cover of the Id-Lab podcast, with the Orion Nebula",
   "titolo-pagina": "Labellula · your photo archive, searchable at last",
   "nav-articoli": "Articles", "nav-perche": "Why", "nav-funzioni": "Features", "nav-musei": "For museums", "nav-scarica": "Download",
   "eroe-occhiello": "Free software · Made in Italy",
@@ -82,6 +83,7 @@ en: {
   "ft-2": "Free software under the AGPL-3.0 licence", "ft-privacy": "Privacy"
 },
 fr: {
+  "pod-titolo": "Écoutez le podcast", "pod-testo": "« Labellula: you know that photo? » : en moins de quatre minutes (en anglais), ce qu’il sait faire, ce qu’il faut et où il se trompe.", "pod-credito": "Textes et analyses par Dino Baldi. Voix générées par intelligence artificielle.", "pod-link": "<a class=\"btn pieno\" href=\"https://open.spotify.com/episode/4zsLb1TOQk8rT67UIaV2lh\" target=\"_blank\" rel=\"noopener\">Écouter sur Spotify ↗</a>", "alt-podcast": "Couverture du podcast d’Id-Lab, avec la nébuleuse d’Orion",
   "titolo-pagina": "Labellula · vos archives photo, enfin retrouvables",
   "nav-articoli": "Articles", "nav-perche": "Pourquoi", "nav-funzioni": "Fonctions", "nav-musei": "Pour les musées", "nav-scarica": "Télécharger",
   "eroe-occhiello": "Logiciel libre · Made in Italy",
@@ -159,6 +161,7 @@ fr: {
   "ft-2": "Logiciel libre sous licence AGPL-3.0", "ft-privacy": "Confidentialité"
 },
 de: {
+  "pod-titolo": "Den Podcast hören", "pod-testo": "„Labellula: you know that photo?“: in knapp vier Minuten (auf Englisch), was es kann, was man braucht und wo es Fehler macht.", "pod-credito": "Texte und Analysen von Dino Baldi. Stimmen mit künstlicher Intelligenz erzeugt.", "pod-link": "<a class=\"btn pieno\" href=\"https://open.spotify.com/episode/4zsLb1TOQk8rT67UIaV2lh\" target=\"_blank\" rel=\"noopener\">Auf Spotify hören ↗</a>", "alt-podcast": "Cover des Id-Lab-Podcasts mit dem Orionnebel",
   "titolo-pagina": "Labellula · Ihr Fotoarchiv, endlich auffindbar",
   "nav-articoli": "Artikel", "nav-perche": "Warum", "nav-funzioni": "Funktionen", "nav-musei": "Für Museen", "nav-scarica": "Download",
   "eroe-occhiello": "Freie Software · Made in Italy",
@@ -236,6 +239,7 @@ de: {
   "ft-2": "Freie Software unter der Lizenz AGPL-3.0", "ft-privacy": "Datenschutz"
 },
 es: {
+  "pod-titolo": "Escucha el podcast", "pod-testo": "«Labellula: you know that photo?»: en menos de cuatro minutos (en inglés), qué sabe hacer, qué necesita y dónde se equivoca.", "pod-credito": "Textos y análisis de Dino Baldi. Voces generadas con inteligencia artificial.", "pod-link": "<a class=\"btn pieno\" href=\"https://open.spotify.com/episode/4zsLb1TOQk8rT67UIaV2lh\" target=\"_blank\" rel=\"noopener\">Escuchar en Spotify ↗</a>", "alt-podcast": "Portada del pódcast de Id-Lab, con la nebulosa de Orión",
   "titolo-pagina": "Labellula · tu archivo fotográfico, por fin localizable",
   "nav-articoli": "Artículos", "nav-perche": "Por qué", "nav-funzioni": "Qué hace", "nav-musei": "Para museos", "nav-scarica": "Descargar",
   "eroe-occhiello": "Software libre · Made in Italy",

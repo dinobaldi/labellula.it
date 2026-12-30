@@ -69,6 +69,14 @@ mark { background: var(--evid); color: inherit; padding: 0 .2em; border-radius: 
 .nata img { height: 38px; width: auto; }
 @media (max-width: 900px) { .eroe-griglia { grid-template-columns: 1fr; } .finestra { transform: none; } }
 
+/* podcast */
+.podcast { display: grid; grid-template-columns: 112px minmax(0, 1fr) auto; gap: 22px; align-items: center; margin-top: 10px; padding: 18px 22px 18px 18px; border: 1px solid var(--bordo); border-radius: var(--raggio); background: var(--carta); box-shadow: var(--ombra); }
+.podcast img { width: 112px; height: 112px; border-radius: 12px; }
+.podcast h2 { font-size: 1.3rem; margin: 0 0 6px; }
+.podcast p { margin: 0 0 6px; }
+.podcast small { display: block; color: var(--tenue); font-size: .85rem; }
+@media (max-width: 700px) { .podcast { grid-template-columns: 80px minmax(0, 1fr); gap: 14px; align-items: start; } .podcast img { width: 80px; height: 80px; } .pod-link { grid-column: 1 / -1; } }
+
 /* sezioni */
 section.blocco { padding: 90px 0; }
 section.alterna { background: var(--carta); border-block: 1px solid var(--bordo); }
